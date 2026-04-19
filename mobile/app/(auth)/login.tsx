@@ -14,33 +14,55 @@ import { Colors } from '../../constants/Colors';
 import { Input } from '../../components/ui/Input';
 import { Button } from '../../components/ui/Button';
 import api from '../../services/api';
+import { useAuthStore } from '../../store/authStore';
 
 export default function Login() {
   const router = useRouter();
+  const loginStore = useAuthStore((s) => s.login);
   const [phone, setPhone] = useState('');
+  const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
   const formatPhone = (raw: string) => raw.replace(/\D/g, '').slice(0, 8);
 
-  const handleSendOtp = async () => {
+  const handleLogin = async () => {
     setError('');
     const digits = phone.replace(/\D/g, '');
     if (digits.length !== 8) {
       setError('Entrez un numéro tunisien valide (8 chiffres)');
       return;
     }
+    if (!password) {
+      setError('Mot de passe requis');
+      return;
+    }
     setLoading(true);
     try {
       const fullPhone = `+216${digits}`;
-      await api.post('/auth/send-otp', { phone: fullPhone });
-      router.push({ pathname: '/(auth)/verify-otp', params: { phone: fullPhone } });
+      const { data } = await api.post('/auth/login/password', {
+        phone: fullPhone,
+        password,
+      });
+
+      await loginStore(data.access_token, data.refresh_token, data.user);
+
+      // Fetch full user profile to hydrate store
+      try {
+        const { data: me } = await api.get('/users/me');
+        useAuthStore.getState().setUser(me);
+      } catch {
+        // ignore — partial user already set
+      }
+
+      router.replace('/(tabs)/home');
     } catch (err: unknown) {
       const msg =
         err && typeof err === 'object' && 'response' in err
           ? (err as { response?: { data?: { error?: string } } }).response?.data?.error
           : undefined;
-      setError(msg ?? "Impossible d'envoyer le code. Réessayez.");
+      setError(msg ?? 'Connexion échouée. Vérifiez vos identifiants.');
     } finally {
       setLoading(false);
     }
@@ -61,7 +83,7 @@ export default function Login() {
             <Text style={styles.logo}>💚 Jam3ia</Text>
             <Text style={styles.title}>Connexion</Text>
             <Text style={styles.subtitle}>
-              Entrez votre numéro tunisien pour recevoir un code par SMS.
+              Connectez-vous avec votre numéro et votre mot de passe.
             </Text>
           </View>
 
@@ -81,16 +103,37 @@ export default function Login() {
                   setError('');
                 }}
                 maxLength={8}
-                error={error || undefined}
               />
             </View>
+
+            <Text style={[styles.inputLabel, { marginTop: 16 }]}>Mot de passe</Text>
+            <View style={styles.passwordRow}>
+              <Input
+                containerStyle={{ flex: 1, marginBottom: 0 }}
+                placeholder="••••••••"
+                secureTextEntry={!showPassword}
+                value={password}
+                onChangeText={(t) => {
+                  setPassword(t);
+                  setError('');
+                }}
+                autoCapitalize="none"
+              />
+              <TouchableOpacity
+                style={styles.eyeBtn}
+                onPress={() => setShowPassword((v) => !v)}
+              >
+                <Text style={styles.eyeText}>{showPassword ? '🙈' : '👁️'}</Text>
+              </TouchableOpacity>
+            </View>
+
             {error ? <Text style={styles.errorText}>{error}</Text> : null}
 
             <Button
-              label="Envoyer le code"
-              onPress={handleSendOtp}
+              label="Se connecter"
+              onPress={handleLogin}
               loading={loading}
-              disabled={phone.replace(/\D/g, '').length !== 8}
+              disabled={phone.replace(/\D/g, '').length !== 8 || !password}
               style={styles.btn}
             />
           </View>
@@ -117,6 +160,7 @@ const styles = StyleSheet.create({
   form: { gap: 4 },
   inputLabel: { fontSize: 13, fontWeight: '600', color: Colors.text, marginBottom: 8 },
   phoneRow: { flexDirection: 'row', gap: 8, alignItems: 'flex-start' },
+  passwordRow: { flexDirection: 'row', gap: 8, alignItems: 'flex-start' },
   prefix: {
     height: 50,
     backgroundColor: Colors.card,
@@ -127,7 +171,18 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   prefixText: { fontSize: 14, fontWeight: '600', color: Colors.text },
-  errorText: { fontSize: 12, color: Colors.danger, marginTop: 4 },
+  eyeBtn: {
+    height: 50,
+    paddingHorizontal: 14,
+    backgroundColor: Colors.card,
+    borderWidth: 1.5,
+    borderColor: Colors.border,
+    borderRadius: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  eyeText: { fontSize: 18 },
+  errorText: { fontSize: 12, color: Colors.danger, marginTop: 8 },
   btn: { marginTop: 24 },
   footer: { flexDirection: 'row', justifyContent: 'center', marginTop: 'auto', paddingTop: 32 },
   footerText: { fontSize: 14, color: Colors.textMuted },

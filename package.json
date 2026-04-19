@@ -1,0 +1,25 @@
+{
+  "name": "we-tontine-digitale",
+  "version": "1.0.0",
+  "description": "WE — Tontine Digitale (Jam3ia Numérique) — Hackathon Finnovo 2025",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "dev:mobile": "cd mobile && npx expo start",
+    "dev:ai": "cd ai-service && python app.py",
+    "dev:all": "concurrently \"npm run dev:backend\" \"npm run dev:admin\" \"npm run dev:mobile\" \"npm run dev:ai\"",
+    "install:backend": "cd backend && npm install",
+    "install:admin": "cd admin && npm install",
+    "install:mobile": "cd mobile && npm install",
+    "install:all": "npm run install:backend && npm run install:admin && npm run install:mobile"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "concurrently": "^8.2.2",
+    "typescript": "~5.9.2"
+  },
+  "dependencies": {
+    "expo": "^55.0.15"
+  }
+}

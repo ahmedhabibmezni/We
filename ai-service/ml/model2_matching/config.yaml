@@ -1,0 +1,27 @@
+# model2_matching/config.yaml
+# Parameters for the Matching / Grouping Engine
+
+grouping:
+  target_group_size: 8
+  n_restarts: 15
+  random_state: 42
+
+constraints:
+  min_group_size: 5
+  max_group_size: 12
+  max_group_risk_avg: 0.60
+  contribution_tolerance: 0.50    # ±50% spread — matches our 200–500 TND seed data range
+
+  # Soft constraint weights (higher = stronger penalty)
+  weight_risk_variance: 1.0
+  weight_urgency_mismatch: 0.5
+  weight_amount_mismatch: 0.8
+
+optimizer:
+  target_risk_avg: 0.40           # Ideal group average risk (balanced low+high)
+
+payout_assignment:
+  # Priority: 1=preference, 2=urgency, 3=risk (lowest risk gets earliest slot)
+  prefer_explicit_position: true
+  urgency_weight: 1.0
+  risk_weight: 0.5

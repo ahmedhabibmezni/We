@@ -1,0 +1,1100 @@
+{
+  "config": {
+    "source": "db",
+    "target_group_size": 8,
+    "n_restarts": 15
+  },
+  "metrics": {
+    "n_valid_groups": 27,
+    "total_members_placed": 216,
+    "avg_group_size": 8.0,
+    "avg_group_risk": 0.3869,
+    "risk_std_between_groups": 0.0227,
+    "avg_intra_group_risk_std": 0.1461,
+    "avg_soft_penalty": 0.3894,
+    "payout_preference_hit_rate": 0.0185,
+    "avg_contribution_cv": 0.3395
+  },
+  "groups": [
+    {
+      "group_id": 1,
+      "members": [
+        "6fb5b3ba-65c6-4b74-9912-b07d17905afb",
+        "da5a39e4-9795-49c7-b019-af4215071571",
+        "2451b65c-d2ec-49c0-a092-b10dd16a6270",
+        "10915758-f5fc-4daf-b288-12bf50e62cbc",
+        "487feed5-ce5b-467a-ad28-25172df70890",
+        "ca02c840-22d9-4e0f-90bd-9299a3cbe943",
+        "93f55bc5-e26e-443d-be52-e9f93b1ec7cd",
+        "2fde3620-9bba-45ec-8ff9-da62ab823c3e"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.42,
+      "risk_std": 0.2266,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "ca02c840-22d9-4e0f-90bd-9299a3cbe943": 5,
+        "da5a39e4-9795-49c7-b019-af4215071571": 1,
+        "487feed5-ce5b-467a-ad28-25172df70890": 2,
+        "2fde3620-9bba-45ec-8ff9-da62ab823c3e": 3,
+        "6fb5b3ba-65c6-4b74-9912-b07d17905afb": 4,
+        "93f55bc5-e26e-443d-be52-e9f93b1ec7cd": 6,
+        "2451b65c-d2ec-49c0-a092-b10dd16a6270": 7,
+        "10915758-f5fc-4daf-b288-12bf50e62cbc": 8
+      },
+      "soft_penalty": 0.3562,
+      "risk_min": 0.2,
+      "risk_max": 0.94,
+      "income_levels": [
+        2,
+        1,
+        4,
+        1,
+        3,
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "group_id": 2,
+      "members": [
+        "ca0cb560-f12a-4039-9e9e-08fb42671ac4",
+        "9c0c0476-2d04-42f6-b43a-f93351570d5d",
+        "c11f7d17-5f84-49d2-ac65-b59552380ffd",
+        "36073917-2c4f-48e4-9490-1bc3c56ec117",
+        "25961991-e416-45c8-a2fc-1cc6e763ebbd",
+        "73d6056f-491b-41ac-81b6-19edb35cdc14",
+        "f31297e1-6d9b-4b2c-8d21-2705e77294cb",
+        "3ac77f92-3bb7-43b9-8015-8ebd9c723173"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.42,
+      "risk_std": 0.2261,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "73d6056f-491b-41ac-81b6-19edb35cdc14": 1,
+        "c11f7d17-5f84-49d2-ac65-b59552380ffd": 2,
+        "f31297e1-6d9b-4b2c-8d21-2705e77294cb": 3,
+        "9c0c0476-2d04-42f6-b43a-f93351570d5d": 4,
+        "3ac77f92-3bb7-43b9-8015-8ebd9c723173": 5,
+        "ca0cb560-f12a-4039-9e9e-08fb42671ac4": 6,
+        "36073917-2c4f-48e4-9490-1bc3c56ec117": 7,
+        "25961991-e416-45c8-a2fc-1cc6e763ebbd": 8
+      },
+      "soft_penalty": 0.4192,
+      "risk_min": 0.2,
+      "risk_max": 0.94,
+      "income_levels": [
+        1,
+        1,
+        4,
+        2,
+        1,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "group_id": 4,
+      "members": [
+        "499692ec-eac6-433c-86af-d07b4cc92a5c",
+        "9bd8e577-f1bf-425c-8c9f-d5d418bc1ef1",
+        "2272d84a-edc8-4f6c-bd6e-48172dd03a95",
+        "22726615-af1d-4f50-b2f9-b542eb4ef898",
+        "dc0202bc-c261-4d73-b4ec-0b1a9a4dd0bc",
+        "677a65e5-1446-4f86-935c-74adc0c074ff",
+        "e9ab678c-3d96-4abc-a3d0-0d5639ea7aed",
+        "c567190e-6dfc-4cd4-8cd2-da6f1b09fb65"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4187,
+      "risk_std": 0.2229,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "499692ec-eac6-433c-86af-d07b4cc92a5c": 1,
+        "2272d84a-edc8-4f6c-bd6e-48172dd03a95": 2,
+        "677a65e5-1446-4f86-935c-74adc0c074ff": 3,
+        "dc0202bc-c261-4d73-b4ec-0b1a9a4dd0bc": 4,
+        "c567190e-6dfc-4cd4-8cd2-da6f1b09fb65": 5,
+        "9bd8e577-f1bf-425c-8c9f-d5d418bc1ef1": 6,
+        "22726615-af1d-4f50-b2f9-b542eb4ef898": 7,
+        "e9ab678c-3d96-4abc-a3d0-0d5639ea7aed": 8
+      },
+      "soft_penalty": 0.5752,
+      "risk_min": 0.2,
+      "risk_max": 0.93,
+      "income_levels": [
+        1,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "group_id": 5,
+      "members": [
+        "e6f8346f-cff1-4bc2-b01b-3c879eedb3de",
+        "7f127ec6-21bb-4477-93c8-82558c72f7f4",
+        "745da0d6-df69-4b42-825b-08163dd47dc6",
+        "9601af25-4399-4dc9-9c7c-4bdd77ab27da",
+        "ebeae0c8-7073-4850-b5d0-ae5c096fe167",
+        "aaf89317-6252-4ed7-acd2-9de8d7682da6",
+        "2447ca2b-aff4-4528-9b59-b1d5b1477545",
+        "a33b7821-93e8-4895-baff-a9b7593ffff3"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4188,
+      "risk_std": 0.2229,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "9601af25-4399-4dc9-9c7c-4bdd77ab27da": 3,
+        "7f127ec6-21bb-4477-93c8-82558c72f7f4": 1,
+        "aaf89317-6252-4ed7-acd2-9de8d7682da6": 2,
+        "a33b7821-93e8-4895-baff-a9b7593ffff3": 4,
+        "e6f8346f-cff1-4bc2-b01b-3c879eedb3de": 5,
+        "745da0d6-df69-4b42-825b-08163dd47dc6": 6,
+        "ebeae0c8-7073-4850-b5d0-ae5c096fe167": 7,
+        "2447ca2b-aff4-4528-9b59-b1d5b1477545": 8
+      },
+      "soft_penalty": 0.3648,
+      "risk_min": 0.2,
+      "risk_max": 0.93,
+      "income_levels": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "group_id": 7,
+      "members": [
+        "7344da84-6328-4b89-a0c1-99461a8eb9c6",
+        "a0ed8857-db0f-4559-aab5-b6799d612116",
+        "4047fbd1-ddb5-47b6-9b68-72df7799a0d8",
+        "280f93e8-5f64-4c58-8d28-3b185f8bf315",
+        "71d53ec9-c380-4b0c-a90c-6a081379451e",
+        "9d81e695-2442-4db8-895c-350da7174899",
+        "f408fc4e-5bab-4aff-8cb4-bdec4284840d",
+        "fb4d35d6-d185-49dd-9990-b1ab4206a6bc"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4138,
+      "risk_std": 0.2139,
+      "avg_contribution": 237.5,
+      "payout_order": {
+        "4047fbd1-ddb5-47b6-9b68-72df7799a0d8": 1,
+        "a0ed8857-db0f-4559-aab5-b6799d612116": 2,
+        "71d53ec9-c380-4b0c-a90c-6a081379451e": 3,
+        "9d81e695-2442-4db8-895c-350da7174899": 4,
+        "f408fc4e-5bab-4aff-8cb4-bdec4284840d": 5,
+        "fb4d35d6-d185-49dd-9990-b1ab4206a6bc": 6,
+        "7344da84-6328-4b89-a0c1-99461a8eb9c6": 7,
+        "280f93e8-5f64-4c58-8d28-3b185f8bf315": 8
+      },
+      "soft_penalty": 0.3544,
+      "risk_min": 0.2,
+      "risk_max": 0.9,
+      "income_levels": [
+        1,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "group_id": 8,
+      "members": [
+        "cf528925-9c43-4358-9a5a-0b3e4d4bfd0c",
+        "bc6a16c4-f0b2-4d52-a5c0-4c5214daccf5",
+        "762d35ed-c498-4741-9bff-9aed7b598a30",
+        "e917a178-3c62-46a1-9fa8-8c9d4f54a8b6",
+        "ef8e976d-cecd-45b3-b9a2-7efd964450e1",
+        "d6d07a2c-d0b4-422d-9d95-7d54182d0dcb",
+        "98bd16c9-d43f-4818-8c86-7d75ede9dd7f",
+        "65412da2-ae8c-4177-be68-e7375c8b307d"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4113,
+      "risk_std": 0.2075,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "bc6a16c4-f0b2-4d52-a5c0-4c5214daccf5": 1,
+        "762d35ed-c498-4741-9bff-9aed7b598a30": 2,
+        "e917a178-3c62-46a1-9fa8-8c9d4f54a8b6": 3,
+        "ef8e976d-cecd-45b3-b9a2-7efd964450e1": 4,
+        "d6d07a2c-d0b4-422d-9d95-7d54182d0dcb": 5,
+        "cf528925-9c43-4358-9a5a-0b3e4d4bfd0c": 6,
+        "98bd16c9-d43f-4818-8c86-7d75ede9dd7f": 7,
+        "65412da2-ae8c-4177-be68-e7375c8b307d": 8
+      },
+      "soft_penalty": 0.3393,
+      "risk_min": 0.2,
+      "risk_max": 0.88,
+      "income_levels": [
+        4,
+        4,
+        2,
+        1,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "group_id": 10,
+      "members": [
+        "84608a4a-4c31-420b-aef5-b734f65db306",
+        "542c5244-08a9-4bb2-974c-9485413357d5",
+        "7954e751-ef12-44b6-8107-fa18b4164fe5",
+        "4b772663-b741-4dbb-a975-339debb8c2ae",
+        "b84231d5-280b-40a9-9359-b650a29a70e3",
+        "a93bae2b-2857-4fba-b500-81e2e25b8465",
+        "f9eba867-dcb2-47cc-909c-f1a42aef1f00",
+        "25f1fe44-5628-4747-bf8b-5bcc15e4ee73"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4125,
+      "risk_std": 0.2037,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "b84231d5-280b-40a9-9359-b650a29a70e3": 1,
+        "542c5244-08a9-4bb2-974c-9485413357d5": 2,
+        "7954e751-ef12-44b6-8107-fa18b4164fe5": 3,
+        "25f1fe44-5628-4747-bf8b-5bcc15e4ee73": 4,
+        "84608a4a-4c31-420b-aef5-b734f65db306": 5,
+        "4b772663-b741-4dbb-a975-339debb8c2ae": 6,
+        "a93bae2b-2857-4fba-b500-81e2e25b8465": 7,
+        "f9eba867-dcb2-47cc-909c-f1a42aef1f00": 8
+      },
+      "soft_penalty": 0.4095,
+      "risk_min": 0.2,
+      "risk_max": 0.87,
+      "income_levels": [
+        4,
+        1,
+        1,
+        2,
+        4,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "group_id": 12,
+      "members": [
+        "38b49b70-e7c5-4bcb-a9e4-4bfa34d01686",
+        "f92cedf8-e4e1-49b5-9d55-e79912cf7f0f",
+        "7b15f64e-7a10-4470-b9f6-3c0b0d79e434",
+        "e74224ce-64c8-4e22-99da-cc38039bc034",
+        "08eb9b4d-94a2-4a96-b8ac-e84aae3b3e17",
+        "098f6e77-a93b-46ae-a5e6-40f6d40e490a",
+        "2c0c1505-2e13-40d9-9e00-6405e4459bbd",
+        "ce2532b9-4ba5-4a1c-b3d7-1a3fb1ecd286"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.41,
+      "risk_std": 0.1962,
+      "avg_contribution": 212.5,
+      "payout_order": {
+        "e74224ce-64c8-4e22-99da-cc38039bc034": 1,
+        "2c0c1505-2e13-40d9-9e00-6405e4459bbd": 2,
+        "08eb9b4d-94a2-4a96-b8ac-e84aae3b3e17": 3,
+        "38b49b70-e7c5-4bcb-a9e4-4bfa34d01686": 4,
+        "f92cedf8-e4e1-49b5-9d55-e79912cf7f0f": 5,
+        "7b15f64e-7a10-4470-b9f6-3c0b0d79e434": 6,
+        "098f6e77-a93b-46ae-a5e6-40f6d40e490a": 7,
+        "ce2532b9-4ba5-4a1c-b3d7-1a3fb1ecd286": 8
+      },
+      "soft_penalty": 0.5765,
+      "risk_min": 0.21,
+      "risk_max": 0.85,
+      "income_levels": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "group_id": 13,
+      "members": [
+        "f2362c3c-0659-47b6-95d5-76d79ef809f9",
+        "0abbffd6-9075-4a59-a9f2-b878d63b2df6",
+        "fa8968c5-2a46-47d4-b105-74f585b42954",
+        "7026e692-3804-40b9-82dc-7e7c3c332a9e",
+        "1799f25e-d2df-49ea-982e-d76584d4c760",
+        "be1f9542-25a7-4d76-b24b-cada869b2be5",
+        "a83a3f34-2302-400e-8bdc-af36de72eab3",
+        "4a2746b1-a07c-40db-9fa5-d03e31490e81"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4088,
+      "risk_std": 0.1896,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "1799f25e-d2df-49ea-982e-d76584d4c760": 1,
+        "a83a3f34-2302-400e-8bdc-af36de72eab3": 2,
+        "4a2746b1-a07c-40db-9fa5-d03e31490e81": 3,
+        "f2362c3c-0659-47b6-95d5-76d79ef809f9": 4,
+        "0abbffd6-9075-4a59-a9f2-b878d63b2df6": 5,
+        "7026e692-3804-40b9-82dc-7e7c3c332a9e": 6,
+        "be1f9542-25a7-4d76-b24b-cada869b2be5": 7,
+        "fa8968c5-2a46-47d4-b105-74f585b42954": 8
+      },
+      "soft_penalty": 0.3322,
+      "risk_min": 0.21,
+      "risk_max": 0.83,
+      "income_levels": [
+        2,
+        1,
+        4,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "group_id": 14,
+      "members": [
+        "91f0b17e-bec1-4abf-8176-22ebda01dafa",
+        "0abb7559-49ab-4ec1-a0af-94e34982fd39",
+        "2f30688d-e85c-4ced-9d33-58855be647ea",
+        "5e606035-4c43-4596-af94-a9b05a2d541a",
+        "da020155-6651-4ff2-8758-1fc2eda43b8c",
+        "14f2c1b3-eaf4-4cb4-8517-456969883212",
+        "92479cde-43e5-42dc-827f-3bad6899c1cd",
+        "11198174-c597-44b7-93f2-4113a255939e"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4062,
+      "risk_std": 0.1833,
+      "avg_contribution": 287.5,
+      "payout_order": {
+        "91f0b17e-bec1-4abf-8176-22ebda01dafa": 1,
+        "0abb7559-49ab-4ec1-a0af-94e34982fd39": 2,
+        "5e606035-4c43-4596-af94-a9b05a2d541a": 3,
+        "da020155-6651-4ff2-8758-1fc2eda43b8c": 4,
+        "2f30688d-e85c-4ced-9d33-58855be647ea": 5,
+        "14f2c1b3-eaf4-4cb4-8517-456969883212": 6,
+        "92479cde-43e5-42dc-827f-3bad6899c1cd": 7,
+        "11198174-c597-44b7-93f2-4113a255939e": 8
+      },
+      "soft_penalty": 0.132,
+      "risk_min": 0.21,
+      "risk_max": 0.81,
+      "income_levels": [
+        1,
+        4,
+        2,
+        1,
+        3,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "group_id": 15,
+      "members": [
+        "75a01fb4-9e4a-48a3-9d69-866aa3e87aa4",
+        "70f99465-1a4c-4184-b9d8-0e53b3f7939e",
+        "4b0d66d4-dcc3-4640-ba95-b19954d7ab64",
+        "c6100055-83db-4773-aed4-e292d8980150",
+        "f082d29f-ce69-4186-a013-70ac5d447e21",
+        "17d21f9d-b749-41a7-9976-0481cf728fda",
+        "3180e3c0-a9a3-4d37-9116-c68578b81dc3",
+        "f3c6555c-2628-438d-b2bc-ca0630210469"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.4037,
+      "risk_std": 0.1812,
+      "avg_contribution": 300.0,
+      "payout_order": {
+        "75a01fb4-9e4a-48a3-9d69-866aa3e87aa4": 1,
+        "70f99465-1a4c-4184-b9d8-0e53b3f7939e": 2,
+        "c6100055-83db-4773-aed4-e292d8980150": 3,
+        "f082d29f-ce69-4186-a013-70ac5d447e21": 4,
+        "17d21f9d-b749-41a7-9976-0481cf728fda": 5,
+        "3180e3c0-a9a3-4d37-9116-c68578b81dc3": 6,
+        "f3c6555c-2628-438d-b2bc-ca0630210469": 7,
+        "4b0d66d4-dcc3-4640-ba95-b19954d7ab64": 8
+      },
+      "soft_penalty": 0.0328,
+      "risk_min": 0.21,
+      "risk_max": 0.8,
+      "income_levels": [
+        2,
+        1,
+        1,
+        4,
+        2,
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "group_id": 17,
+      "members": [
+        "b7ffd0c1-3344-4b78-ba68-6a3ecc688b57",
+        "8f8abae8-d88a-42e0-91db-c44ea7d1d7c0",
+        "214c2bcb-ff3b-4e61-92b4-206f5fbea04d",
+        "ab310561-3e5f-474f-a152-90e4d89be8cb",
+        "efeb4adc-3a73-4cc2-a173-32e3e9f89324",
+        "3346cb39-ba29-4808-afd0-0427ee097b3c",
+        "02ad2c4f-c8fa-40d8-800c-39fbc678f02c",
+        "5818e85b-5595-4588-9cdb-f39c19d29505"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3838,
+      "risk_std": 0.1361,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "8f8abae8-d88a-42e0-91db-c44ea7d1d7c0": 1,
+        "214c2bcb-ff3b-4e61-92b4-206f5fbea04d": 2,
+        "efeb4adc-3a73-4cc2-a173-32e3e9f89324": 3,
+        "3346cb39-ba29-4808-afd0-0427ee097b3c": 4,
+        "02ad2c4f-c8fa-40d8-800c-39fbc678f02c": 5,
+        "5818e85b-5595-4588-9cdb-f39c19d29505": 6,
+        "b7ffd0c1-3344-4b78-ba68-6a3ecc688b57": 7,
+        "ab310561-3e5f-474f-a152-90e4d89be8cb": 8
+      },
+      "soft_penalty": 0.3337,
+      "risk_min": 0.21,
+      "risk_max": 0.65,
+      "income_levels": [
+        4,
+        1,
+        4,
+        4,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "group_id": 20,
+      "members": [
+        "7a5b53ba-8242-4809-884d-6441428cfdf5",
+        "10ab1ce5-ed6e-4b04-abc5-5f977aeba237",
+        "b0ece1cd-2ac0-4209-bac2-ebbc8eed9d80",
+        "6479b05d-8c32-421d-9eee-2b4655661f48",
+        "4f99bd9e-a1ff-47fe-9a7d-556f09957c74",
+        "809af235-d1c6-4503-92fa-5614f92fd4f7",
+        "c758f6de-909d-425a-995a-d5b2005493ec",
+        "6b775603-70e4-45be-abe2-fa7d816bcbaa"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3838,
+      "risk_std": 0.1342,
+      "avg_contribution": 262.5,
+      "payout_order": {
+        "6479b05d-8c32-421d-9eee-2b4655661f48": 1,
+        "c758f6de-909d-425a-995a-d5b2005493ec": 2,
+        "10ab1ce5-ed6e-4b04-abc5-5f977aeba237": 3,
+        "b0ece1cd-2ac0-4209-bac2-ebbc8eed9d80": 4,
+        "4f99bd9e-a1ff-47fe-9a7d-556f09957c74": 5,
+        "6b775603-70e4-45be-abe2-fa7d816bcbaa": 6,
+        "7a5b53ba-8242-4809-884d-6441428cfdf5": 7,
+        "809af235-d1c6-4503-92fa-5614f92fd4f7": 8
+      },
+      "soft_penalty": 0.3605,
+      "risk_min": 0.21,
+      "risk_max": 0.64,
+      "income_levels": [
+        3,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "group_id": 22,
+      "members": [
+        "dd67bec4-9654-4ee1-804a-0518df2acfa9",
+        "92024ecd-23d1-475b-b7de-b04718066929",
+        "f4559748-c6d4-4c49-a491-7405742aaf6f",
+        "f330e54f-0b43-4312-96d1-638637aa5d85",
+        "850a78b1-f9e6-403a-a6fe-59c6fb2dee85",
+        "686301e4-fa0a-4126-872f-547eb790f01a",
+        "98227743-0e59-412d-8b96-0cbadcfeb8c4",
+        "cd9286bf-a520-4625-9701-672e612b0dcc"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3812,
+      "risk_std": 0.1253,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "dd67bec4-9654-4ee1-804a-0518df2acfa9": 1,
+        "f4559748-c6d4-4c49-a491-7405742aaf6f": 2,
+        "98227743-0e59-412d-8b96-0cbadcfeb8c4": 3,
+        "cd9286bf-a520-4625-9701-672e612b0dcc": 4,
+        "92024ecd-23d1-475b-b7de-b04718066929": 5,
+        "f330e54f-0b43-4312-96d1-638637aa5d85": 6,
+        "850a78b1-f9e6-403a-a6fe-59c6fb2dee85": 7,
+        "686301e4-fa0a-4126-872f-547eb790f01a": 8
+      },
+      "soft_penalty": 0.5847,
+      "risk_min": 0.21,
+      "risk_max": 0.61,
+      "income_levels": [
+        2,
+        1,
+        3,
+        1,
+        4,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "group_id": 29,
+      "members": [
+        "9b864bba-aceb-4784-9458-7dd586e425fc",
+        "5f5f093a-3843-4b33-9262-3c544c2a5bd7",
+        "2315c4d6-599f-4c8c-ba88-9260402975a6",
+        "659f5086-0ff5-4441-9c2f-a5b54a1c49b8",
+        "a080b2c9-bf7d-4f9d-89ef-0de2e9c41003",
+        "5deb43e2-c0dc-4a34-a71e-1058e2329d39",
+        "84a45eae-4072-4cf7-bff0-49d7d97c6c70",
+        "c86d25a2-18e8-405f-8c41-83bccbab064d"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3687,
+      "risk_std": 0.1049,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "659f5086-0ff5-4441-9c2f-a5b54a1c49b8": 1,
+        "5deb43e2-c0dc-4a34-a71e-1058e2329d39": 2,
+        "9b864bba-aceb-4784-9458-7dd586e425fc": 3,
+        "5f5f093a-3843-4b33-9262-3c544c2a5bd7": 4,
+        "2315c4d6-599f-4c8c-ba88-9260402975a6": 5,
+        "a080b2c9-bf7d-4f9d-89ef-0de2e9c41003": 6,
+        "84a45eae-4072-4cf7-bff0-49d7d97c6c70": 7,
+        "c86d25a2-18e8-405f-8c41-83bccbab064d": 8
+      },
+      "soft_penalty": 0.6362,
+      "risk_min": 0.22,
+      "risk_max": 0.53,
+      "income_levels": [
+        3,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "group_id": 30,
+      "members": [
+        "fc5b5a56-a9b5-4ab4-8dd3-dc065cef522c",
+        "30ce5531-e7a3-4c5a-a30b-d4aef24417f0",
+        "fb9ad6e8-d8f4-4cd1-8332-443f300e7082",
+        "a1c62e85-8264-4190-923e-4f80e7771118",
+        "df5e6b4a-a44b-46ed-abee-e3d7b86863d0",
+        "13e884db-520f-4c3d-bf44-7156078bee17",
+        "22d06b93-12bd-4a6f-8268-8d449baf95b7",
+        "9b744f74-175f-4b73-81dc-e7b85fcf062b"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3675,
+      "risk_std": 0.1028,
+      "avg_contribution": 262.5,
+      "payout_order": {
+        "fc5b5a56-a9b5-4ab4-8dd3-dc065cef522c": 2,
+        "30ce5531-e7a3-4c5a-a30b-d4aef24417f0": 1,
+        "a1c62e85-8264-4190-923e-4f80e7771118": 3,
+        "df5e6b4a-a44b-46ed-abee-e3d7b86863d0": 4,
+        "9b744f74-175f-4b73-81dc-e7b85fcf062b": 5,
+        "13e884db-520f-4c3d-bf44-7156078bee17": 6,
+        "22d06b93-12bd-4a6f-8268-8d449baf95b7": 7,
+        "fb9ad6e8-d8f4-4cd1-8332-443f300e7082": 8
+      },
+      "soft_penalty": 0.2373,
+      "risk_min": 0.22,
+      "risk_max": 0.52,
+      "income_levels": [
+        3,
+        2,
+        3,
+        4,
+        1,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "group_id": 31,
+      "members": [
+        "fc6c9921-4cc9-41ff-bcfd-054b5d8fc88f",
+        "9e8636ed-6a4c-408f-9d31-7e610789bd1a",
+        "1a9954f8-37e9-4742-b539-5541ec1655cf",
+        "6c71da32-87fb-4637-8530-f501eec8b199",
+        "8ad406aa-c624-4379-a0ba-5ee038a32899",
+        "9f8df7df-85c8-4ba2-9fa9-1db3ee91cee7",
+        "04e958d9-1d7d-4e62-b521-3ef99ecb3d01",
+        "0a7ab6fd-99ac-4d15-8a98-a6e23f87b63f"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3675,
+      "risk_std": 0.0987,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "fc6c9921-4cc9-41ff-bcfd-054b5d8fc88f": 1,
+        "9e8636ed-6a4c-408f-9d31-7e610789bd1a": 2,
+        "1a9954f8-37e9-4742-b539-5541ec1655cf": 3,
+        "6c71da32-87fb-4637-8530-f501eec8b199": 4,
+        "8ad406aa-c624-4379-a0ba-5ee038a32899": 5,
+        "04e958d9-1d7d-4e62-b521-3ef99ecb3d01": 6,
+        "0a7ab6fd-99ac-4d15-8a98-a6e23f87b63f": 7,
+        "9f8df7df-85c8-4ba2-9fa9-1db3ee91cee7": 8
+      },
+      "soft_penalty": 0.419,
+      "risk_min": 0.23,
+      "risk_max": 0.51,
+      "income_levels": [
+        4,
+        4,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "group_id": 32,
+      "members": [
+        "d5333687-e819-46a1-8166-b8c2bad02754",
+        "76c7b882-17db-42a8-8b84-6c5fbdcac0fc",
+        "a347c7d1-dcbf-40e3-8e3b-e12c6d959b3c",
+        "ab7e2052-1f78-4de9-b57a-768d6590b16e",
+        "fee0b1d7-fd29-4482-8adb-5c1144affd24",
+        "d18c8e51-841b-40eb-8c39-282693ee3469",
+        "aad142ee-7470-43ee-b651-39f6117a98d4",
+        "2cf4a68f-376c-4daf-a0ff-563b3e9a6ec4"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3663,
+      "risk_std": 0.0966,
+      "avg_contribution": 212.5,
+      "payout_order": {
+        "76c7b882-17db-42a8-8b84-6c5fbdcac0fc": 1,
+        "fee0b1d7-fd29-4482-8adb-5c1144affd24": 2,
+        "aad142ee-7470-43ee-b651-39f6117a98d4": 3,
+        "ab7e2052-1f78-4de9-b57a-768d6590b16e": 4,
+        "d5333687-e819-46a1-8166-b8c2bad02754": 5,
+        "a347c7d1-dcbf-40e3-8e3b-e12c6d959b3c": 6,
+        "d18c8e51-841b-40eb-8c39-282693ee3469": 7,
+        "2cf4a68f-376c-4daf-a0ff-563b3e9a6ec4": 8
+      },
+      "soft_penalty": 0.4213,
+      "risk_min": 0.23,
+      "risk_max": 0.5,
+      "income_levels": [
+        1,
+        1,
+        2,
+        3,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "group_id": 36,
+      "members": [
+        "1179f366-8a33-4126-bf9d-3b1fc6555405",
+        "fdbe73dc-2718-48c5-a463-21397375ab28",
+        "38050fc2-7743-4b21-b89c-dd784b67d70e",
+        "197e48da-8693-4723-8215-55ad8e17bc1c",
+        "c001b5b9-38ff-45e9-a82a-dbad37acadc6",
+        "23081a33-901a-41f9-b8f4-9461b9a3e247",
+        "e0c31ece-d7dc-4a9d-89ad-7dfc641d1c36",
+        "dac524d1-dbc3-43f9-9082-243b24335973"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3675,
+      "risk_std": 0.0977,
+      "avg_contribution": 275.0,
+      "payout_order": {
+        "dac524d1-dbc3-43f9-9082-243b24335973": 1,
+        "fdbe73dc-2718-48c5-a463-21397375ab28": 2,
+        "38050fc2-7743-4b21-b89c-dd784b67d70e": 3,
+        "23081a33-901a-41f9-b8f4-9461b9a3e247": 4,
+        "e0c31ece-d7dc-4a9d-89ad-7dfc641d1c36": 5,
+        "1179f366-8a33-4126-bf9d-3b1fc6555405": 6,
+        "197e48da-8693-4723-8215-55ad8e17bc1c": 7,
+        "c001b5b9-38ff-45e9-a82a-dbad37acadc6": 8
+      },
+      "soft_penalty": 0.2152,
+      "risk_min": 0.23,
+      "risk_max": 0.49,
+      "income_levels": [
+        1,
+        3,
+        2,
+        2,
+        4,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "group_id": 38,
+      "members": [
+        "759eb870-2ec6-45ab-9456-23b0dfa91e7d",
+        "e77732aa-ffff-434c-9b3f-dcfab03089a1",
+        "e157b25c-3f58-44ca-b060-c918fd3ab759",
+        "6ba7b264-d5cf-40ae-92f6-639a24eeb417",
+        "acb82cd0-6b26-408e-a6d3-ea332401e98b",
+        "ba1ef257-c1d6-4da0-a45a-d370549c5f2e",
+        "6f428d68-7845-4026-81a0-be396b1bc241",
+        "605f95db-10d9-49e4-b0ea-d66e5473c96c"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3663,
+      "risk_std": 0.098,
+      "avg_contribution": 237.5,
+      "payout_order": {
+        "759eb870-2ec6-45ab-9456-23b0dfa91e7d": 1,
+        "e157b25c-3f58-44ca-b060-c918fd3ab759": 2,
+        "e77732aa-ffff-434c-9b3f-dcfab03089a1": 3,
+        "6ba7b264-d5cf-40ae-92f6-639a24eeb417": 4,
+        "ba1ef257-c1d6-4da0-a45a-d370549c5f2e": 5,
+        "acb82cd0-6b26-408e-a6d3-ea332401e98b": 6,
+        "6f428d68-7845-4026-81a0-be396b1bc241": 7,
+        "605f95db-10d9-49e4-b0ea-d66e5473c96c": 8
+      },
+      "soft_penalty": 0.5702,
+      "risk_min": 0.23,
+      "risk_max": 0.49,
+      "income_levels": [
+        3,
+        4,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "group_id": 41,
+      "members": [
+        "fc18512e-9bb1-40eb-9a46-7b27764a1a2f",
+        "ac5ffca3-56d8-4170-ba92-91906adbd9b9",
+        "508a5ae7-6c50-4bbb-88f8-cd5f38b4e64b",
+        "12c91ed1-7356-48e2-9cc8-0597584fd418",
+        "9667d6a1-ff23-4a8d-ba04-0b303ce88f2d",
+        "c65414de-2dd5-403c-aa2f-8e4e3dbed92b",
+        "f39f5653-75b9-44ae-80e0-6f424341b657",
+        "ed6fbd65-a1b7-4706-8bff-761853561f65"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.365,
+      "risk_std": 0.0972,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "12c91ed1-7356-48e2-9cc8-0597584fd418": 1,
+        "f39f5653-75b9-44ae-80e0-6f424341b657": 2,
+        "fc18512e-9bb1-40eb-9a46-7b27764a1a2f": 3,
+        "ac5ffca3-56d8-4170-ba92-91906adbd9b9": 4,
+        "9667d6a1-ff23-4a8d-ba04-0b303ce88f2d": 5,
+        "ed6fbd65-a1b7-4706-8bff-761853561f65": 6,
+        "508a5ae7-6c50-4bbb-88f8-cd5f38b4e64b": 7,
+        "c65414de-2dd5-403c-aa2f-8e4e3dbed92b": 8
+      },
+      "soft_penalty": 0.5372,
+      "risk_min": 0.23,
+      "risk_max": 0.49,
+      "income_levels": [
+        3,
+        4,
+        3,
+        2,
+        1,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "group_id": 42,
+      "members": [
+        "81828ee4-d5a2-432a-abf8-6a5e8e4679d0",
+        "bad732aa-31bd-4a4a-aa67-7ea6399a956a",
+        "7df84227-fc54-4b44-aa8c-a8e375bee968",
+        "8aa57f52-6cdd-4015-ac04-35a520d00329",
+        "5b82b6bf-5e2f-4402-ac5d-282679136d52",
+        "f4dc5287-a98a-489c-830a-78305c059c65",
+        "eba5a8c7-1e57-4cec-bb71-2ca6034143cc",
+        "0a735cb6-b76b-47a7-9504-8152a7fc8f3e"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.365,
+      "risk_std": 0.0972,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "7df84227-fc54-4b44-aa8c-a8e375bee968": 1,
+        "8aa57f52-6cdd-4015-ac04-35a520d00329": 2,
+        "5b82b6bf-5e2f-4402-ac5d-282679136d52": 3,
+        "f4dc5287-a98a-489c-830a-78305c059c65": 4,
+        "eba5a8c7-1e57-4cec-bb71-2ca6034143cc": 5,
+        "81828ee4-d5a2-432a-abf8-6a5e8e4679d0": 6,
+        "bad732aa-31bd-4a4a-aa67-7ea6399a956a": 7,
+        "0a735cb6-b76b-47a7-9504-8152a7fc8f3e": 8
+      },
+      "soft_penalty": 0.3246,
+      "risk_min": 0.23,
+      "risk_max": 0.49,
+      "income_levels": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "group_id": 44,
+      "members": [
+        "4a8bca93-5f2b-4eac-b30e-99dab079c736",
+        "7a6880c2-fe45-46a8-879f-86fd743a3518",
+        "549ff155-95f8-41b7-ac74-8af6bad0abe1",
+        "e58768e2-a305-424b-9505-0081384938c2",
+        "8b2d51b1-cf53-4e13-ba67-cd02289c5326",
+        "373f6b55-2ad4-4876-9156-874936376bb2",
+        "0c2242e4-a3dd-4045-b6aa-0c05094fe4cb",
+        "b6d8489f-08af-4bfc-8530-e4e15d71b663"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.365,
+      "risk_std": 0.0972,
+      "avg_contribution": 237.5,
+      "payout_order": {
+        "4a8bca93-5f2b-4eac-b30e-99dab079c736": 1,
+        "549ff155-95f8-41b7-ac74-8af6bad0abe1": 2,
+        "e58768e2-a305-424b-9505-0081384938c2": 3,
+        "373f6b55-2ad4-4876-9156-874936376bb2": 4,
+        "7a6880c2-fe45-46a8-879f-86fd743a3518": 5,
+        "8b2d51b1-cf53-4e13-ba67-cd02289c5326": 6,
+        "0c2242e4-a3dd-4045-b6aa-0c05094fe4cb": 7,
+        "b6d8489f-08af-4bfc-8530-e4e15d71b663": 8
+      },
+      "soft_penalty": 0.3952,
+      "risk_min": 0.23,
+      "risk_max": 0.49,
+      "income_levels": [
+        1,
+        3,
+        1,
+        3,
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "group_id": 47,
+      "members": [
+        "85e86780-be56-4edf-abb5-2045add1183f",
+        "68acc937-61ec-44f1-b609-6c88c4cd6fb2",
+        "58683624-27fb-47b8-899d-6c01cd09d7dd",
+        "5587366a-9265-407e-80c0-ec2c13d7c4ee",
+        "7b1ff01f-bd9c-4ea3-8489-b8c37e182495",
+        "b42709b6-3457-4e33-812a-4b024f898f8f",
+        "9662e435-127d-4fb4-a2fd-4ab30729c6a0",
+        "85fc43a1-848a-443b-87a6-da668bbd01bd"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3625,
+      "risk_std": 0.0957,
+      "avg_contribution": 225.0,
+      "payout_order": {
+        "85e86780-be56-4edf-abb5-2045add1183f": 1,
+        "58683624-27fb-47b8-899d-6c01cd09d7dd": 2,
+        "85fc43a1-848a-443b-87a6-da668bbd01bd": 3,
+        "9662e435-127d-4fb4-a2fd-4ab30729c6a0": 4,
+        "68acc937-61ec-44f1-b609-6c88c4cd6fb2": 5,
+        "5587366a-9265-407e-80c0-ec2c13d7c4ee": 6,
+        "7b1ff01f-bd9c-4ea3-8489-b8c37e182495": 7,
+        "b42709b6-3457-4e33-812a-4b024f898f8f": 8
+      },
+      "soft_penalty": 0.3772,
+      "risk_min": 0.24,
+      "risk_max": 0.48,
+      "income_levels": [
+        4,
+        3,
+        4,
+        2,
+        1,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "group_id": 48,
+      "members": [
+        "9229c747-efe4-4896-851e-74d5c61049da",
+        "447f8eba-fa84-4e88-a932-353e1921ebeb",
+        "2c9786f6-3f1a-43c8-9f54-9b82998f149e",
+        "7aa41a9e-b63a-47ee-990c-63021b578150",
+        "e227c297-b22b-423f-b822-8611572b6075",
+        "3fe666c9-4c15-4b83-9f7b-200e954ddd55",
+        "c191f3fe-15f2-4882-b83d-1ebb70aec4c9",
+        "d8025fdb-9ce0-4bde-9720-962c510ea9c3"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3625,
+      "risk_std": 0.0957,
+      "avg_contribution": 212.5,
+      "payout_order": {
+        "7aa41a9e-b63a-47ee-990c-63021b578150": 1,
+        "e227c297-b22b-423f-b822-8611572b6075": 2,
+        "3fe666c9-4c15-4b83-9f7b-200e954ddd55": 3,
+        "447f8eba-fa84-4e88-a932-353e1921ebeb": 4,
+        "9229c747-efe4-4896-851e-74d5c61049da": 5,
+        "2c9786f6-3f1a-43c8-9f54-9b82998f149e": 6,
+        "d8025fdb-9ce0-4bde-9720-962c510ea9c3": 7,
+        "c191f3fe-15f2-4882-b83d-1ebb70aec4c9": 8
+      },
+      "soft_penalty": 0.3233,
+      "risk_min": 0.24,
+      "risk_max": 0.48,
+      "income_levels": [
+        2,
+        1,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "group_id": 49,
+      "members": [
+        "66e122b1-76a9-4edb-9375-ea4d8f65ee81",
+        "32da2e91-0612-4158-952c-b7ac4050f971",
+        "8107dcfd-0b86-4dee-b2a8-e8e1a671ea80",
+        "b9d2015b-c3f2-4c9b-a6c8-eeb167b730f9",
+        "70681cc3-834e-4a60-94e7-59c4a7f28975",
+        "b7a97c49-b098-40e4-8c4c-e428c8003cc8",
+        "97e9079a-624b-41b5-a64c-192913998d8b",
+        "9b7a881f-0fde-488a-9784-e04021d1ccc4"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.3638,
+      "risk_std": 0.0964,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "66e122b1-76a9-4edb-9375-ea4d8f65ee81": 1,
+        "70681cc3-834e-4a60-94e7-59c4a7f28975": 2,
+        "97e9079a-624b-41b5-a64c-192913998d8b": 3,
+        "8107dcfd-0b86-4dee-b2a8-e8e1a671ea80": 4,
+        "b9d2015b-c3f2-4c9b-a6c8-eeb167b730f9": 5,
+        "b7a97c49-b098-40e4-8c4c-e428c8003cc8": 6,
+        "32da2e91-0612-4158-952c-b7ac4050f971": 7,
+        "9b7a881f-0fde-488a-9784-e04021d1ccc4": 8
+      },
+      "soft_penalty": 0.3055,
+      "risk_min": 0.24,
+      "risk_max": 0.48,
+      "income_levels": [
+        2,
+        4,
+        3,
+        1,
+        3,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "group_id": 50,
+      "members": [
+        "49ed4603-e315-4dc8-a001-fe3f9b556027",
+        "f610c5a3-3f98-436c-90d8-d13971309c22",
+        "74e93e7d-f1d5-498c-92d7-5e5a672560c1",
+        "fb550697-09b7-4254-a45c-2ae8c05b984f",
+        "d0b79d86-83b6-472b-8f11-0413c9b9abad",
+        "345105b3-dcbe-419e-9d33-b3326dba7967",
+        "bbbacc5a-57b9-4b6f-a0d0-e1a0ebf30e7b",
+        "af058d1c-bfd6-40de-ae53-4d815363d5e5"
+      ],
+      "size": 8,
+      "avg_risk_score": 0.365,
+      "risk_std": 0.0958,
+      "avg_contribution": 250.0,
+      "payout_order": {
+        "345105b3-dcbe-419e-9d33-b3326dba7967": 1,
+        "f610c5a3-3f98-436c-90d8-d13971309c22": 2,
+        "74e93e7d-f1d5-498c-92d7-5e5a672560c1": 3,
+        "d0b79d86-83b6-472b-8f11-0413c9b9abad": 4,
+        "af058d1c-bfd6-40de-ae53-4d815363d5e5": 5,
+        "49ed4603-e315-4dc8-a001-fe3f9b556027": 6,
+        "fb550697-09b7-4254-a45c-2ae8c05b984f": 7,
+        "bbbacc5a-57b9-4b6f-a0d0-e1a0ebf30e7b": 8
+      },
+      "soft_penalty": 0.5793,
+      "risk_min": 0.24,
+      "risk_max": 0.48,
+      "income_levels": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        3,
+        4,
+        3
+      ]
+    }
+  ]
+}

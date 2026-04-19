@@ -1,0 +1,41 @@
+# model3_simulation/config.yaml
+# Configuration for the Tontine Simulation Model
+
+simulation:
+  n_iterations: 300             # Monte Carlo iterations per group per scenario
+  cycle_interval_days: 30       # Days between tontine payment due dates
+  failure_threshold: 0.70       # Pot collection below this fraction = cycle failure
+  random_state: 42
+
+evaluation:
+  # A group is "successful" if fewer than this fraction of its cycles fail
+  success_failure_rate_threshold: 0.20
+
+default_model:
+  # Blend weights for computing per-cycle default probability
+  risk_score_weight: 0.70
+  liquidity_shortfall_weight: 0.30
+  # Maximum default probability cap (prevents certainty)
+  max_p_default: 0.95
+  # Feedback: factor applied to risk_score after a default event
+  default_risk_escalation: 1.05
+  default_delay_increment_days: 2
+
+scenarios:
+  # Stress factors applied to base default probability by scenario
+  late_cycle_shock:
+    shock_start_cycle: 8
+    stress_factor: 1.80
+  early_defaults:
+    shock_cycles: [1, 2, 3]
+    stress_factor: 2.00
+  sustained_stress:
+    stress_factor: 1.40
+    risk_multiplier: 1.10
+  optimistic:
+    stress_factor: 0.70
+    risk_multiplier: 0.80
+
+output:
+  save_raw_iterations: false    # Set true to include full per-iteration data in output
+  output_path: "simulation_results.json"

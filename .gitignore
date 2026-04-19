@@ -1,0 +1,78 @@
+# Claude-related files
+CLAUDE.md
+**/CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.local.md
+.claude/
+**/.claude/
+.claude.json
+**/.claude.json
+
+# Credentials & secrets
+.env
+.env.*
+!.env.example
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets.json
+credentials.json
+**/secrets.json
+**/credentials.json
+.secrets/
+config/secrets.*
+
+# Service account / cloud keys
+*service-account*.json
+*serviceaccount*.json
+*-credentials.json
+aws-credentials
+.aws/
+gcloud-key.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.next/
+.expo/
+.expo-shared/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Supabase local
+.supabase/

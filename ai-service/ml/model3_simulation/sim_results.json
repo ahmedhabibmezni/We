@@ -1,0 +1,2702 @@
+[
+  {
+    "group_id": 1,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "70.25% \u00b1 17.42%",
+    "collection_rate": "58.96% \u00b1 6.60%",
+    "avg_defaulters_per_cycle": 3.28,
+    "total_shortfall_mean": 6566.67,
+    "cycle_default_probs": [
+      0.46,
+      0.4433,
+      0.4325,
+      0.4133,
+      0.415,
+      0.3762,
+      0.3671,
+      0.3758
+    ]
+  },
+  {
+    "group_id": 1,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.21% \u00b1 17.04%",
+    "collection_rate": "74.76% \u00b1 5.41%",
+    "avg_defaulters_per_cycle": 2.02,
+    "total_shortfall_mean": 4038.33,
+    "cycle_default_probs": [
+      0.2938,
+      0.2817,
+      0.2858,
+      0.27,
+      0.2367,
+      0.2192,
+      0.2092,
+      0.2229
+    ]
+  },
+  {
+    "group_id": 1,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "74.29% \u00b1 16.20%",
+    "collection_rate": "55.22% \u00b1 6.64%",
+    "avg_defaulters_per_cycle": 3.58,
+    "total_shortfall_mean": 7164.17,
+    "cycle_default_probs": [
+      0.46,
+      0.4433,
+      0.4325,
+      0.4133,
+      0.415,
+      0.3762,
+      0.3671,
+      0.6746
+    ]
+  },
+  {
+    "group_id": 1,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.92% \u00b1 10.65%",
+    "collection_rate": "38.22% \u00b1 5.83%",
+    "avg_defaulters_per_cycle": 4.94,
+    "total_shortfall_mean": 9884.17,
+    "cycle_default_probs": [
+      0.8517,
+      0.8738,
+      0.8867,
+      0.4758,
+      0.4854,
+      0.4704,
+      0.4508,
+      0.4475
+    ]
+  },
+  {
+    "group_id": 1,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.08% \u00b1 4.73%",
+    "collection_rate": "34.74% \u00b1 6.74%",
+    "avg_defaulters_per_cycle": 5.22,
+    "total_shortfall_mean": 10441.67,
+    "cycle_default_probs": [
+      0.6729,
+      0.6562,
+      0.6438,
+      0.6517,
+      0.6562,
+      0.6388,
+      0.645,
+      0.6562
+    ]
+  },
+  {
+    "group_id": 2,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.67% \u00b1 16.15%",
+    "collection_rate": "57.72% \u00b1 7.05%",
+    "avg_defaulters_per_cycle": 3.38,
+    "total_shortfall_mean": 6088.5,
+    "cycle_default_probs": [
+      0.5133,
+      0.4562,
+      0.4542,
+      0.4104,
+      0.4046,
+      0.3908,
+      0.37,
+      0.3829
+    ]
+  },
+  {
+    "group_id": 2,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.50% \u00b1 16.65%",
+    "collection_rate": "74.99% \u00b1 5.52%",
+    "avg_defaulters_per_cycle": 2.0,
+    "total_shortfall_mean": 3600.75,
+    "cycle_default_probs": [
+      0.3154,
+      0.3008,
+      0.2729,
+      0.2446,
+      0.2454,
+      0.2229,
+      0.1996,
+      0.1988
+    ]
+  },
+  {
+    "group_id": 2,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.67% \u00b1 14.37%",
+    "collection_rate": "54.10% \u00b1 7.25%",
+    "avg_defaulters_per_cycle": 3.67,
+    "total_shortfall_mean": 6609.0,
+    "cycle_default_probs": [
+      0.5133,
+      0.4562,
+      0.4542,
+      0.4104,
+      0.4046,
+      0.3908,
+      0.37,
+      0.6721
+    ]
+  },
+  {
+    "group_id": 2,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.04% \u00b1 10.32%",
+    "collection_rate": "34.71% \u00b1 5.63%",
+    "avg_defaulters_per_cycle": 5.22,
+    "total_shortfall_mean": 9402.0,
+    "cycle_default_probs": [
+      0.9483,
+      0.9429,
+      0.935,
+      0.5104,
+      0.4983,
+      0.4854,
+      0.4587,
+      0.4442
+    ]
+  },
+  {
+    "group_id": 2,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.96% \u00b1 3.74%",
+    "collection_rate": "31.10% \u00b1 7.55%",
+    "avg_defaulters_per_cycle": 5.51,
+    "total_shortfall_mean": 9921.0,
+    "cycle_default_probs": [
+      0.7283,
+      0.7008,
+      0.6942,
+      0.6833,
+      0.675,
+      0.6721,
+      0.6746,
+      0.6833
+    ]
+  },
+  {
+    "group_id": 4,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.62% \u00b1 16.44%",
+    "collection_rate": "58.65% \u00b1 6.71%",
+    "avg_defaulters_per_cycle": 3.31,
+    "total_shortfall_mean": 5954.25,
+    "cycle_default_probs": [
+      0.4654,
+      0.4454,
+      0.4392,
+      0.4225,
+      0.4088,
+      0.3854,
+      0.3729,
+      0.3683
+    ]
+  },
+  {
+    "group_id": 4,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "31.62% \u00b1 16.87%",
+    "collection_rate": "75.28% \u00b1 5.60%",
+    "avg_defaulters_per_cycle": 1.98,
+    "total_shortfall_mean": 3559.5,
+    "cycle_default_probs": [
+      0.3058,
+      0.2842,
+      0.265,
+      0.2546,
+      0.2362,
+      0.2225,
+      0.2062,
+      0.2029
+    ]
+  },
+  {
+    "group_id": 4,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.38% \u00b1 14.85%",
+    "collection_rate": "55.01% \u00b1 6.44%",
+    "avg_defaulters_per_cycle": 3.6,
+    "total_shortfall_mean": 6478.5,
+    "cycle_default_probs": [
+      0.4654,
+      0.4454,
+      0.4392,
+      0.4225,
+      0.4088,
+      0.3854,
+      0.3729,
+      0.6596
+    ]
+  },
+  {
+    "group_id": 4,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.04% \u00b1 11.51%",
+    "collection_rate": "38.21% \u00b1 5.80%",
+    "avg_defaulters_per_cycle": 4.94,
+    "total_shortfall_mean": 8897.25,
+    "cycle_default_probs": [
+      0.8675,
+      0.8638,
+      0.8833,
+      0.4875,
+      0.4896,
+      0.4637,
+      0.4512,
+      0.4363
+    ]
+  },
+  {
+    "group_id": 4,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "97.75% \u00b1 5.70%",
+    "collection_rate": "34.07% \u00b1 6.92%",
+    "avg_defaulters_per_cycle": 5.27,
+    "total_shortfall_mean": 9493.5,
+    "cycle_default_probs": [
+      0.6783,
+      0.6687,
+      0.6525,
+      0.6646,
+      0.6546,
+      0.6538,
+      0.6425,
+      0.6592
+    ]
+  },
+  {
+    "group_id": 5,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "67.08% \u00b1 17.91%",
+    "collection_rate": "60.73% \u00b1 6.66%",
+    "avg_defaulters_per_cycle": 3.14,
+    "total_shortfall_mean": 5655.0,
+    "cycle_default_probs": [
+      0.405,
+      0.4321,
+      0.4296,
+      0.3921,
+      0.3962,
+      0.3775,
+      0.3558,
+      0.3533
+    ]
+  },
+  {
+    "group_id": 5,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "28.21% \u00b1 16.32%",
+    "collection_rate": "76.65% \u00b1 5.30%",
+    "avg_defaulters_per_cycle": 1.87,
+    "total_shortfall_mean": 3363.0,
+    "cycle_default_probs": [
+      0.24,
+      0.2754,
+      0.2704,
+      0.2529,
+      0.2279,
+      0.2292,
+      0.1904,
+      0.1821
+    ]
+  },
+  {
+    "group_id": 5,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.83% \u00b1 16.47%",
+    "collection_rate": "57.29% \u00b1 6.69%",
+    "avg_defaulters_per_cycle": 3.42,
+    "total_shortfall_mean": 6150.0,
+    "cycle_default_probs": [
+      0.405,
+      0.4321,
+      0.4296,
+      0.3921,
+      0.3962,
+      0.3775,
+      0.3558,
+      0.6283
+    ]
+  },
+  {
+    "group_id": 5,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "84.96% \u00b1 11.87%",
+    "collection_rate": "42.88% \u00b1 5.68%",
+    "avg_defaulters_per_cycle": 4.57,
+    "total_shortfall_mean": 8225.25,
+    "cycle_default_probs": [
+      0.7892,
+      0.7971,
+      0.8125,
+      0.4167,
+      0.4471,
+      0.4446,
+      0.4412,
+      0.4213
+    ]
+  },
+  {
+    "group_id": 5,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "97.08% \u00b1 5.85%",
+    "collection_rate": "38.43% \u00b1 7.00%",
+    "avg_defaulters_per_cycle": 4.93,
+    "total_shortfall_mean": 8866.5,
+    "cycle_default_probs": [
+      0.6104,
+      0.625,
+      0.6208,
+      0.6033,
+      0.5946,
+      0.6279,
+      0.6229,
+      0.6208
+    ]
+  },
+  {
+    "group_id": 7,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "70.71% \u00b1 16.13%",
+    "collection_rate": "59.13% \u00b1 6.97%",
+    "avg_defaulters_per_cycle": 3.27,
+    "total_shortfall_mean": 6213.0,
+    "cycle_default_probs": [
+      0.4521,
+      0.4379,
+      0.4338,
+      0.41,
+      0.3904,
+      0.4117,
+      0.3875,
+      0.3467
+    ]
+  },
+  {
+    "group_id": 7,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "29.96% \u00b1 17.47%",
+    "collection_rate": "75.77% \u00b1 5.83%",
+    "avg_defaulters_per_cycle": 1.94,
+    "total_shortfall_mean": 3682.83,
+    "cycle_default_probs": [
+      0.2954,
+      0.2612,
+      0.2783,
+      0.26,
+      0.2267,
+      0.2217,
+      0.2029,
+      0.1921
+    ]
+  },
+  {
+    "group_id": 7,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "75.88% \u00b1 14.75%",
+    "collection_rate": "55.40% \u00b1 7.13%",
+    "avg_defaulters_per_cycle": 3.57,
+    "total_shortfall_mean": 6779.83,
+    "cycle_default_probs": [
+      0.4521,
+      0.4379,
+      0.4338,
+      0.41,
+      0.3904,
+      0.4117,
+      0.3875,
+      0.645
+    ]
+  },
+  {
+    "group_id": 7,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.54% \u00b1 11.11%",
+    "collection_rate": "38.64% \u00b1 5.64%",
+    "avg_defaulters_per_cycle": 4.91,
+    "total_shortfall_mean": 9326.62,
+    "cycle_default_probs": [
+      0.8654,
+      0.8721,
+      0.8704,
+      0.4725,
+      0.4746,
+      0.455,
+      0.4575,
+      0.4412
+    ]
+  },
+  {
+    "group_id": 7,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.04% \u00b1 4.77%",
+    "collection_rate": "35.02% \u00b1 7.53%",
+    "avg_defaulters_per_cycle": 5.2,
+    "total_shortfall_mean": 9877.62,
+    "cycle_default_probs": [
+      0.6571,
+      0.6488,
+      0.6529,
+      0.6454,
+      0.6504,
+      0.6396,
+      0.6471,
+      0.6575
+    ]
+  },
+  {
+    "group_id": 8,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.00% \u00b1 16.63%",
+    "collection_rate": "58.18% \u00b1 7.04%",
+    "avg_defaulters_per_cycle": 3.35,
+    "total_shortfall_mean": 6690.83,
+    "cycle_default_probs": [
+      0.4642,
+      0.4546,
+      0.4483,
+      0.42,
+      0.4096,
+      0.3996,
+      0.3846,
+      0.3646
+    ]
+  },
+  {
+    "group_id": 8,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "30.92% \u00b1 16.21%",
+    "collection_rate": "75.18% \u00b1 5.33%",
+    "avg_defaulters_per_cycle": 1.99,
+    "total_shortfall_mean": 3971.67,
+    "cycle_default_probs": [
+      0.31,
+      0.2838,
+      0.2754,
+      0.25,
+      0.2371,
+      0.2204,
+      0.2121,
+      0.1971
+    ]
+  },
+  {
+    "group_id": 8,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.88% \u00b1 15.25%",
+    "collection_rate": "54.45% \u00b1 7.19%",
+    "avg_defaulters_per_cycle": 3.64,
+    "total_shortfall_mean": 7288.33,
+    "cycle_default_probs": [
+      0.4642,
+      0.4546,
+      0.4483,
+      0.42,
+      0.4096,
+      0.3996,
+      0.3846,
+      0.6633
+    ]
+  },
+  {
+    "group_id": 8,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.67% \u00b1 10.83%",
+    "collection_rate": "37.21% \u00b1 5.80%",
+    "avg_defaulters_per_cycle": 5.02,
+    "total_shortfall_mean": 10045.83,
+    "cycle_default_probs": [
+      0.9017,
+      0.8929,
+      0.8992,
+      0.4938,
+      0.4863,
+      0.4742,
+      0.4379,
+      0.4371
+    ]
+  },
+  {
+    "group_id": 8,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.79% \u00b1 3.83%",
+    "collection_rate": "32.84% \u00b1 7.10%",
+    "avg_defaulters_per_cycle": 5.37,
+    "total_shortfall_mean": 10745.0,
+    "cycle_default_probs": [
+      0.6933,
+      0.685,
+      0.6696,
+      0.6763,
+      0.6512,
+      0.6642,
+      0.6621,
+      0.6708
+    ]
+  },
+  {
+    "group_id": 10,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "74.12% \u00b1 16.86%",
+    "collection_rate": "57.77% \u00b1 6.97%",
+    "avg_defaulters_per_cycle": 3.38,
+    "total_shortfall_mean": 6081.0,
+    "cycle_default_probs": [
+      0.4892,
+      0.4704,
+      0.4354,
+      0.415,
+      0.41,
+      0.3971,
+      0.3958,
+      0.3654
+    ]
+  },
+  {
+    "group_id": 10,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.46% \u00b1 18.11%",
+    "collection_rate": "74.75% \u00b1 5.87%",
+    "avg_defaulters_per_cycle": 2.02,
+    "total_shortfall_mean": 3636.0,
+    "cycle_default_probs": [
+      0.3063,
+      0.3058,
+      0.2712,
+      0.2454,
+      0.2387,
+      0.23,
+      0.2167,
+      0.2058
+    ]
+  },
+  {
+    "group_id": 10,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "78.46% \u00b1 15.55%",
+    "collection_rate": "53.96% \u00b1 7.13%",
+    "avg_defaulters_per_cycle": 3.68,
+    "total_shortfall_mean": 6630.0,
+    "cycle_default_probs": [
+      0.4892,
+      0.4704,
+      0.4354,
+      0.415,
+      0.41,
+      0.3971,
+      0.3958,
+      0.6704
+    ]
+  },
+  {
+    "group_id": 10,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.92% \u00b1 11.01%",
+    "collection_rate": "35.70% \u00b1 5.79%",
+    "avg_defaulters_per_cycle": 5.14,
+    "total_shortfall_mean": 9259.5,
+    "cycle_default_probs": [
+      0.9125,
+      0.9217,
+      0.9142,
+      0.4946,
+      0.4913,
+      0.4758,
+      0.4667,
+      0.4675
+    ]
+  },
+  {
+    "group_id": 10,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.42% \u00b1 4.28%",
+    "collection_rate": "32.11% \u00b1 7.25%",
+    "avg_defaulters_per_cycle": 5.43,
+    "total_shortfall_mean": 9776.25,
+    "cycle_default_probs": [
+      0.7238,
+      0.6908,
+      0.6954,
+      0.6721,
+      0.6608,
+      0.6587,
+      0.6592,
+      0.6704
+    ]
+  },
+  {
+    "group_id": 12,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.04% \u00b1 17.55%",
+    "collection_rate": "57.15% \u00b1 7.15%",
+    "avg_defaulters_per_cycle": 3.43,
+    "total_shortfall_mean": 5828.17,
+    "cycle_default_probs": [
+      0.5096,
+      0.4571,
+      0.4629,
+      0.425,
+      0.42,
+      0.3987,
+      0.3787,
+      0.3762
+    ]
+  },
+  {
+    "group_id": 12,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.00% \u00b1 16.97%",
+    "collection_rate": "74.57% \u00b1 5.80%",
+    "avg_defaulters_per_cycle": 2.03,
+    "total_shortfall_mean": 3458.08,
+    "cycle_default_probs": [
+      0.3179,
+      0.3046,
+      0.2829,
+      0.25,
+      0.2437,
+      0.2292,
+      0.1996,
+      0.2062
+    ]
+  },
+  {
+    "group_id": 12,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.75% \u00b1 16.19%",
+    "collection_rate": "53.42% \u00b1 7.36%",
+    "avg_defaulters_per_cycle": 3.73,
+    "total_shortfall_mean": 6334.62,
+    "cycle_default_probs": [
+      0.5096,
+      0.4571,
+      0.4629,
+      0.425,
+      0.42,
+      0.3987,
+      0.3787,
+      0.6742
+    ]
+  },
+  {
+    "group_id": 12,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.50% \u00b1 10.66%",
+    "collection_rate": "35.47% \u00b1 5.59%",
+    "avg_defaulters_per_cycle": 5.16,
+    "total_shortfall_mean": 8776.25,
+    "cycle_default_probs": [
+      0.9158,
+      0.9137,
+      0.9167,
+      0.5267,
+      0.495,
+      0.4858,
+      0.4562,
+      0.4525
+    ]
+  },
+  {
+    "group_id": 12,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.42% \u00b1 4.40%",
+    "collection_rate": "31.93% \u00b1 6.98%",
+    "avg_defaulters_per_cycle": 5.45,
+    "total_shortfall_mean": 9257.21,
+    "cycle_default_probs": [
+      0.7275,
+      0.6858,
+      0.68,
+      0.6667,
+      0.6817,
+      0.665,
+      0.6671,
+      0.6717
+    ]
+  },
+  {
+    "group_id": 13,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.29% \u00b1 15.83%",
+    "collection_rate": "57.13% \u00b1 7.08%",
+    "avg_defaulters_per_cycle": 3.43,
+    "total_shortfall_mean": 6860.0,
+    "cycle_default_probs": [
+      0.5158,
+      0.4646,
+      0.4554,
+      0.4375,
+      0.41,
+      0.3892,
+      0.3887,
+      0.3688
+    ]
+  },
+  {
+    "group_id": 13,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.33% \u00b1 16.81%",
+    "collection_rate": "74.49% \u00b1 5.62%",
+    "avg_defaulters_per_cycle": 2.04,
+    "total_shortfall_mean": 4081.67,
+    "cycle_default_probs": [
+      0.3362,
+      0.3004,
+      0.2733,
+      0.2679,
+      0.2362,
+      0.2242,
+      0.2033,
+      0.1992
+    ]
+  },
+  {
+    "group_id": 13,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.67% \u00b1 14.69%",
+    "collection_rate": "53.55% \u00b1 7.20%",
+    "avg_defaulters_per_cycle": 3.72,
+    "total_shortfall_mean": 7431.67,
+    "cycle_default_probs": [
+      0.5158,
+      0.4646,
+      0.4554,
+      0.4375,
+      0.41,
+      0.3892,
+      0.3887,
+      0.6546
+    ]
+  },
+  {
+    "group_id": 13,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "90.50% \u00b1 10.58%",
+    "collection_rate": "34.23% \u00b1 5.99%",
+    "avg_defaulters_per_cycle": 5.26,
+    "total_shortfall_mean": 10522.5,
+    "cycle_default_probs": [
+      0.9437,
+      0.9421,
+      0.935,
+      0.5275,
+      0.5108,
+      0.4775,
+      0.47,
+      0.4546
+    ]
+  },
+  {
+    "group_id": 13,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "99.54% \u00b1 2.35%",
+    "collection_rate": "28.86% \u00b1 7.51%",
+    "avg_defaulters_per_cycle": 5.69,
+    "total_shortfall_mean": 11382.5,
+    "cycle_default_probs": [
+      0.7721,
+      0.7146,
+      0.7163,
+      0.7113,
+      0.6963,
+      0.6883,
+      0.6963,
+      0.6963
+    ]
+  },
+  {
+    "group_id": 14,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.50% \u00b1 16.14%",
+    "collection_rate": "58.64% \u00b1 6.55%",
+    "avg_defaulters_per_cycle": 3.31,
+    "total_shortfall_mean": 7611.08,
+    "cycle_default_probs": [
+      0.4475,
+      0.4546,
+      0.4313,
+      0.4296,
+      0.4142,
+      0.3942,
+      0.37,
+      0.3679
+    ]
+  },
+  {
+    "group_id": 14,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "30.79% \u00b1 16.47%",
+    "collection_rate": "75.66% \u00b1 5.67%",
+    "avg_defaulters_per_cycle": 1.95,
+    "total_shortfall_mean": 4478.29,
+    "cycle_default_probs": [
+      0.2842,
+      0.2787,
+      0.2704,
+      0.2625,
+      0.2346,
+      0.2296,
+      0.2037,
+      0.1833
+    ]
+  },
+  {
+    "group_id": 14,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.12% \u00b1 14.44%",
+    "collection_rate": "55.08% \u00b1 6.42%",
+    "avg_defaulters_per_cycle": 3.59,
+    "total_shortfall_mean": 8265.62,
+    "cycle_default_probs": [
+      0.4475,
+      0.4546,
+      0.4313,
+      0.4296,
+      0.4142,
+      0.3942,
+      0.37,
+      0.6525
+    ]
+  },
+  {
+    "group_id": 14,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.46% \u00b1 10.88%",
+    "collection_rate": "38.05% \u00b1 6.08%",
+    "avg_defaulters_per_cycle": 4.96,
+    "total_shortfall_mean": 11399.38,
+    "cycle_default_probs": [
+      0.8571,
+      0.8771,
+      0.8896,
+      0.4867,
+      0.4825,
+      0.4746,
+      0.4421,
+      0.4467
+    ]
+  },
+  {
+    "group_id": 14,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.17% \u00b1 5.08%",
+    "collection_rate": "33.94% \u00b1 7.11%",
+    "avg_defaulters_per_cycle": 5.28,
+    "total_shortfall_mean": 12154.54,
+    "cycle_default_probs": [
+      0.6404,
+      0.6863,
+      0.6713,
+      0.6596,
+      0.665,
+      0.6529,
+      0.6596,
+      0.6496
+    ]
+  },
+  {
+    "group_id": 15,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.42% \u00b1 15.80%",
+    "collection_rate": "58.20% \u00b1 6.49%",
+    "avg_defaulters_per_cycle": 3.34,
+    "total_shortfall_mean": 8026.0,
+    "cycle_default_probs": [
+      0.4838,
+      0.4646,
+      0.4358,
+      0.4071,
+      0.4092,
+      0.3917,
+      0.3787,
+      0.3733
+    ]
+  },
+  {
+    "group_id": 15,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "34.25% \u00b1 17.29%",
+    "collection_rate": "74.56% \u00b1 5.59%",
+    "avg_defaulters_per_cycle": 2.03,
+    "total_shortfall_mean": 4884.0,
+    "cycle_default_probs": [
+      0.3271,
+      0.2913,
+      0.2842,
+      0.2667,
+      0.2308,
+      0.2137,
+      0.2129,
+      0.2083
+    ]
+  },
+  {
+    "group_id": 15,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.08% \u00b1 14.10%",
+    "collection_rate": "54.50% \u00b1 6.49%",
+    "avg_defaulters_per_cycle": 3.64,
+    "total_shortfall_mean": 8736.0,
+    "cycle_default_probs": [
+      0.4838,
+      0.4646,
+      0.4358,
+      0.4071,
+      0.4092,
+      0.3917,
+      0.3787,
+      0.6692
+    ]
+  },
+  {
+    "group_id": 15,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.29% \u00b1 11.08%",
+    "collection_rate": "36.58% \u00b1 5.74%",
+    "avg_defaulters_per_cycle": 5.07,
+    "total_shortfall_mean": 12176.0,
+    "cycle_default_probs": [
+      0.8946,
+      0.8938,
+      0.9071,
+      0.5133,
+      0.4892,
+      0.4729,
+      0.4592,
+      0.4433
+    ]
+  },
+  {
+    "group_id": 15,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.75% \u00b1 4.15%",
+    "collection_rate": "31.89% \u00b1 6.86%",
+    "avg_defaulters_per_cycle": 5.45,
+    "total_shortfall_mean": 13077.0,
+    "cycle_default_probs": [
+      0.7146,
+      0.6946,
+      0.6829,
+      0.6737,
+      0.6758,
+      0.6663,
+      0.6821,
+      0.6587
+    ]
+  },
+  {
+    "group_id": 17,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.12% \u00b1 16.93%",
+    "collection_rate": "59.13% \u00b1 7.15%",
+    "avg_defaulters_per_cycle": 3.27,
+    "total_shortfall_mean": 6539.17,
+    "cycle_default_probs": [
+      0.455,
+      0.4475,
+      0.4429,
+      0.4138,
+      0.3892,
+      0.3854,
+      0.3762,
+      0.3596
+    ]
+  },
+  {
+    "group_id": 17,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "30.17% \u00b1 17.12%",
+    "collection_rate": "75.55% \u00b1 5.59%",
+    "avg_defaulters_per_cycle": 1.96,
+    "total_shortfall_mean": 3912.5,
+    "cycle_default_probs": [
+      0.2904,
+      0.2929,
+      0.2733,
+      0.2575,
+      0.2283,
+      0.2196,
+      0.2117,
+      0.1825
+    ]
+  },
+  {
+    "group_id": 17,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "75.92% \u00b1 15.92%",
+    "collection_rate": "55.56% \u00b1 7.40%",
+    "avg_defaulters_per_cycle": 3.56,
+    "total_shortfall_mean": 7110.83,
+    "cycle_default_probs": [
+      0.455,
+      0.4475,
+      0.4429,
+      0.4138,
+      0.3892,
+      0.3854,
+      0.3762,
+      0.6454
+    ]
+  },
+  {
+    "group_id": 17,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "86.83% \u00b1 11.48%",
+    "collection_rate": "39.05% \u00b1 5.96%",
+    "avg_defaulters_per_cycle": 4.88,
+    "total_shortfall_mean": 9751.67,
+    "cycle_default_probs": [
+      0.8654,
+      0.8733,
+      0.8733,
+      0.4729,
+      0.4671,
+      0.4596,
+      0.4537,
+      0.4104
+    ]
+  },
+  {
+    "group_id": 17,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.17% \u00b1 4.87%",
+    "collection_rate": "34.55% \u00b1 7.54%",
+    "avg_defaulters_per_cycle": 5.24,
+    "total_shortfall_mean": 10472.5,
+    "cycle_default_probs": [
+      0.6713,
+      0.6729,
+      0.6488,
+      0.6354,
+      0.6517,
+      0.6542,
+      0.6596,
+      0.6425
+    ]
+  },
+  {
+    "group_id": 20,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.92% \u00b1 16.39%",
+    "collection_rate": "57.46% \u00b1 7.04%",
+    "avg_defaulters_per_cycle": 3.4,
+    "total_shortfall_mean": 7147.0,
+    "cycle_default_probs": [
+      0.5042,
+      0.4642,
+      0.4433,
+      0.4238,
+      0.3979,
+      0.405,
+      0.3925,
+      0.3725
+    ]
+  },
+  {
+    "group_id": 20,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.92% \u00b1 17.35%",
+    "collection_rate": "74.45% \u00b1 5.83%",
+    "avg_defaulters_per_cycle": 2.04,
+    "total_shortfall_mean": 4292.75,
+    "cycle_default_probs": [
+      0.3279,
+      0.2971,
+      0.2817,
+      0.255,
+      0.2342,
+      0.2387,
+      0.2087,
+      0.2008
+    ]
+  },
+  {
+    "group_id": 20,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "78.42% \u00b1 15.51%",
+    "collection_rate": "53.93% \u00b1 7.24%",
+    "avg_defaulters_per_cycle": 3.69,
+    "total_shortfall_mean": 7739.38,
+    "cycle_default_probs": [
+      0.5042,
+      0.4642,
+      0.4433,
+      0.4238,
+      0.3979,
+      0.405,
+      0.3925,
+      0.6546
+    ]
+  },
+  {
+    "group_id": 20,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.38% \u00b1 10.89%",
+    "collection_rate": "36.26% \u00b1 6.00%",
+    "avg_defaulters_per_cycle": 5.1,
+    "total_shortfall_mean": 10709.12,
+    "cycle_default_probs": [
+      0.9204,
+      0.9113,
+      0.9171,
+      0.4954,
+      0.4933,
+      0.4954,
+      0.4462,
+      0.4204
+    ]
+  },
+  {
+    "group_id": 20,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.67% \u00b1 3.86%",
+    "collection_rate": "32.13% \u00b1 7.60%",
+    "avg_defaulters_per_cycle": 5.43,
+    "total_shortfall_mean": 11403.0,
+    "cycle_default_probs": [
+      0.7079,
+      0.6937,
+      0.6825,
+      0.6746,
+      0.6692,
+      0.6608,
+      0.6779,
+      0.6633
+    ]
+  },
+  {
+    "group_id": 22,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.71% \u00b1 16.36%",
+    "collection_rate": "58.25% \u00b1 7.01%",
+    "avg_defaulters_per_cycle": 3.34,
+    "total_shortfall_mean": 6680.0,
+    "cycle_default_probs": [
+      0.4842,
+      0.4421,
+      0.4354,
+      0.4225,
+      0.4167,
+      0.3713,
+      0.3858,
+      0.3821
+    ]
+  },
+  {
+    "group_id": 22,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "31.17% \u00b1 16.31%",
+    "collection_rate": "75.54% \u00b1 5.55%",
+    "avg_defaulters_per_cycle": 1.96,
+    "total_shortfall_mean": 3914.17,
+    "cycle_default_probs": [
+      0.2988,
+      0.2854,
+      0.2721,
+      0.2479,
+      0.2429,
+      0.2033,
+      0.2171,
+      0.1896
+    ]
+  },
+  {
+    "group_id": 22,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.04% \u00b1 14.81%",
+    "collection_rate": "54.59% \u00b1 6.87%",
+    "avg_defaulters_per_cycle": 3.63,
+    "total_shortfall_mean": 7265.0,
+    "cycle_default_probs": [
+      0.4842,
+      0.4421,
+      0.4354,
+      0.4225,
+      0.4167,
+      0.3713,
+      0.3858,
+      0.6746
+    ]
+  },
+  {
+    "group_id": 22,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.96% \u00b1 11.87%",
+    "collection_rate": "36.37% \u00b1 5.64%",
+    "avg_defaulters_per_cycle": 5.09,
+    "total_shortfall_mean": 10180.83,
+    "cycle_default_probs": [
+      0.9092,
+      0.9154,
+      0.9137,
+      0.5067,
+      0.4696,
+      0.4742,
+      0.4442,
+      0.4575
+    ]
+  },
+  {
+    "group_id": 22,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.54% \u00b1 4.26%",
+    "collection_rate": "32.64% \u00b1 7.39%",
+    "avg_defaulters_per_cycle": 5.39,
+    "total_shortfall_mean": 10777.5,
+    "cycle_default_probs": [
+      0.7033,
+      0.6854,
+      0.6671,
+      0.67,
+      0.6479,
+      0.6813,
+      0.67,
+      0.6637
+    ]
+  },
+  {
+    "group_id": 29,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "66.46% \u00b1 16.82%",
+    "collection_rate": "60.55% \u00b1 6.57%",
+    "avg_defaulters_per_cycle": 3.16,
+    "total_shortfall_mean": 5680.5,
+    "cycle_default_probs": [
+      0.4258,
+      0.4175,
+      0.42,
+      0.4138,
+      0.3883,
+      0.3733,
+      0.3579,
+      0.3592
+    ]
+  },
+  {
+    "group_id": 29,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "29.38% \u00b1 15.38%",
+    "collection_rate": "76.04% \u00b1 5.46%",
+    "avg_defaulters_per_cycle": 1.92,
+    "total_shortfall_mean": 3450.75,
+    "cycle_default_probs": [
+      0.2658,
+      0.2704,
+      0.265,
+      0.2687,
+      0.23,
+      0.2067,
+      0.195,
+      0.2154
+    ]
+  },
+  {
+    "group_id": 29,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.46% \u00b1 15.96%",
+    "collection_rate": "57.01% \u00b1 6.75%",
+    "avg_defaulters_per_cycle": 3.44,
+    "total_shortfall_mean": 6190.5,
+    "cycle_default_probs": [
+      0.4258,
+      0.4175,
+      0.42,
+      0.4138,
+      0.3883,
+      0.3733,
+      0.3579,
+      0.6425
+    ]
+  },
+  {
+    "group_id": 29,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "84.17% \u00b1 12.05%",
+    "collection_rate": "41.42% \u00b1 5.94%",
+    "avg_defaulters_per_cycle": 4.69,
+    "total_shortfall_mean": 8436.0,
+    "cycle_default_probs": [
+      0.8321,
+      0.8254,
+      0.835,
+      0.4517,
+      0.4567,
+      0.4371,
+      0.4288,
+      0.42
+    ]
+  },
+  {
+    "group_id": 29,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "96.46% \u00b1 6.57%",
+    "collection_rate": "37.81% \u00b1 7.04%",
+    "avg_defaulters_per_cycle": 4.98,
+    "total_shortfall_mean": 8955.75,
+    "cycle_default_probs": [
+      0.6283,
+      0.6096,
+      0.6108,
+      0.65,
+      0.62,
+      0.6271,
+      0.6204,
+      0.6092
+    ]
+  },
+  {
+    "group_id": 30,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "70.67% \u00b1 17.38%",
+    "collection_rate": "58.67% \u00b1 7.19%",
+    "avg_defaulters_per_cycle": 3.31,
+    "total_shortfall_mean": 6944.0,
+    "cycle_default_probs": [
+      0.4467,
+      0.4454,
+      0.4462,
+      0.4333,
+      0.3975,
+      0.3946,
+      0.3729,
+      0.37
+    ]
+  },
+  {
+    "group_id": 30,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.38% \u00b1 16.72%",
+    "collection_rate": "74.62% \u00b1 5.71%",
+    "avg_defaulters_per_cycle": 2.03,
+    "total_shortfall_mean": 4263.88,
+    "cycle_default_probs": [
+      0.2938,
+      0.285,
+      0.2825,
+      0.2583,
+      0.2521,
+      0.2354,
+      0.2083,
+      0.215
+    ]
+  },
+  {
+    "group_id": 30,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "75.21% \u00b1 15.92%",
+    "collection_rate": "55.14% \u00b1 7.16%",
+    "avg_defaulters_per_cycle": 3.59,
+    "total_shortfall_mean": 7537.25,
+    "cycle_default_probs": [
+      0.4467,
+      0.4454,
+      0.4462,
+      0.4333,
+      0.3975,
+      0.3946,
+      0.3729,
+      0.6525
+    ]
+  },
+  {
+    "group_id": 30,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.83% \u00b1 10.37%",
+    "collection_rate": "37.81% \u00b1 5.51%",
+    "avg_defaulters_per_cycle": 4.98,
+    "total_shortfall_mean": 10448.38,
+    "cycle_default_probs": [
+      0.8638,
+      0.8712,
+      0.8879,
+      0.4963,
+      0.4825,
+      0.4829,
+      0.4596,
+      0.4313
+    ]
+  },
+  {
+    "group_id": 30,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.62% \u00b1 4.53%",
+    "collection_rate": "34.11% \u00b1 7.34%",
+    "avg_defaulters_per_cycle": 5.27,
+    "total_shortfall_mean": 11068.75,
+    "cycle_default_probs": [
+      0.67,
+      0.6587,
+      0.6438,
+      0.6608,
+      0.6675,
+      0.6488,
+      0.6692,
+      0.6521
+    ]
+  },
+  {
+    "group_id": 31,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.42% \u00b1 15.76%",
+    "collection_rate": "57.54% \u00b1 6.58%",
+    "avg_defaulters_per_cycle": 3.4,
+    "total_shortfall_mean": 6114.75,
+    "cycle_default_probs": [
+      0.4758,
+      0.4688,
+      0.44,
+      0.4313,
+      0.4213,
+      0.3904,
+      0.3858,
+      0.3837
+    ]
+  },
+  {
+    "group_id": 31,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.71% \u00b1 17.49%",
+    "collection_rate": "74.56% \u00b1 5.68%",
+    "avg_defaulters_per_cycle": 2.04,
+    "total_shortfall_mean": 3663.75,
+    "cycle_default_probs": [
+      0.3154,
+      0.3046,
+      0.2938,
+      0.2487,
+      0.2471,
+      0.2142,
+      0.2137,
+      0.1979
+    ]
+  },
+  {
+    "group_id": 31,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.88% \u00b1 14.35%",
+    "collection_rate": "53.95% \u00b1 6.63%",
+    "avg_defaulters_per_cycle": 3.68,
+    "total_shortfall_mean": 6630.75,
+    "cycle_default_probs": [
+      0.4758,
+      0.4688,
+      0.44,
+      0.4313,
+      0.4213,
+      0.3904,
+      0.3858,
+      0.6704
+    ]
+  },
+  {
+    "group_id": 31,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.83% \u00b1 11.81%",
+    "collection_rate": "36.81% \u00b1 5.77%",
+    "avg_defaulters_per_cycle": 5.06,
+    "total_shortfall_mean": 9099.75,
+    "cycle_default_probs": [
+      0.8983,
+      0.9062,
+      0.9154,
+      0.4988,
+      0.465,
+      0.4667,
+      0.4654,
+      0.4396
+    ]
+  },
+  {
+    "group_id": 31,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.75% \u00b1 3.89%",
+    "collection_rate": "32.62% \u00b1 6.98%",
+    "avg_defaulters_per_cycle": 5.39,
+    "total_shortfall_mean": 9702.75,
+    "cycle_default_probs": [
+      0.7071,
+      0.6883,
+      0.67,
+      0.6608,
+      0.6633,
+      0.6675,
+      0.6571,
+      0.6763
+    ]
+  },
+  {
+    "group_id": 32,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.58% \u00b1 16.88%",
+    "collection_rate": "57.93% \u00b1 7.02%",
+    "avg_defaulters_per_cycle": 3.37,
+    "total_shortfall_mean": 5721.92,
+    "cycle_default_probs": [
+      0.4879,
+      0.4592,
+      0.45,
+      0.4175,
+      0.4004,
+      0.4113,
+      0.3708,
+      0.3688
+    ]
+  },
+  {
+    "group_id": 32,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.29% \u00b1 16.25%",
+    "collection_rate": "75.15% \u00b1 5.39%",
+    "avg_defaulters_per_cycle": 1.99,
+    "total_shortfall_mean": 3379.46,
+    "cycle_default_probs": [
+      0.3129,
+      0.3033,
+      0.2671,
+      0.2512,
+      0.2367,
+      0.2133,
+      0.2079,
+      0.1954
+    ]
+  },
+  {
+    "group_id": 32,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.33% \u00b1 14.89%",
+    "collection_rate": "54.33% \u00b1 6.92%",
+    "avg_defaulters_per_cycle": 3.65,
+    "total_shortfall_mean": 6211.38,
+    "cycle_default_probs": [
+      0.4879,
+      0.4592,
+      0.45,
+      0.4175,
+      0.4004,
+      0.4113,
+      0.3708,
+      0.6567
+    ]
+  },
+  {
+    "group_id": 32,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.75% \u00b1 10.28%",
+    "collection_rate": "36.80% \u00b1 5.77%",
+    "avg_defaulters_per_cycle": 5.06,
+    "total_shortfall_mean": 8595.62,
+    "cycle_default_probs": [
+      0.9092,
+      0.9158,
+      0.9017,
+      0.4954,
+      0.4721,
+      0.485,
+      0.4517,
+      0.4254
+    ]
+  },
+  {
+    "group_id": 32,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.38% \u00b1 4.78%",
+    "collection_rate": "33.43% \u00b1 7.82%",
+    "avg_defaulters_per_cycle": 5.33,
+    "total_shortfall_mean": 9053.21,
+    "cycle_default_probs": [
+      0.6925,
+      0.6763,
+      0.6767,
+      0.6608,
+      0.6575,
+      0.6604,
+      0.6454,
+      0.6558
+    ]
+  },
+  {
+    "group_id": 36,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "70.71% \u00b1 16.42%",
+    "collection_rate": "59.11% \u00b1 6.81%",
+    "avg_defaulters_per_cycle": 3.27,
+    "total_shortfall_mean": 7196.75,
+    "cycle_default_probs": [
+      0.4717,
+      0.4342,
+      0.4358,
+      0.425,
+      0.3975,
+      0.3746,
+      0.3633,
+      0.3692
+    ]
+  },
+  {
+    "group_id": 36,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "29.46% \u00b1 17.27%",
+    "collection_rate": "75.84% \u00b1 5.60%",
+    "avg_defaulters_per_cycle": 1.93,
+    "total_shortfall_mean": 4251.5,
+    "cycle_default_probs": [
+      0.2938,
+      0.2717,
+      0.2729,
+      0.2533,
+      0.2279,
+      0.2133,
+      0.2162,
+      0.1833
+    ]
+  },
+  {
+    "group_id": 36,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "75.21% \u00b1 15.79%",
+    "collection_rate": "55.55% \u00b1 6.82%",
+    "avg_defaulters_per_cycle": 3.56,
+    "total_shortfall_mean": 7823.75,
+    "cycle_default_probs": [
+      0.4717,
+      0.4342,
+      0.4358,
+      0.425,
+      0.3975,
+      0.3746,
+      0.3633,
+      0.6542
+    ]
+  },
+  {
+    "group_id": 36,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.67% \u00b1 11.90%",
+    "collection_rate": "38.96% \u00b1 5.87%",
+    "avg_defaulters_per_cycle": 4.88,
+    "total_shortfall_mean": 10742.42,
+    "cycle_default_probs": [
+      0.8575,
+      0.8725,
+      0.8767,
+      0.4829,
+      0.475,
+      0.4483,
+      0.4325,
+      0.4375
+    ]
+  },
+  {
+    "group_id": 36,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.25% \u00b1 4.79%",
+    "collection_rate": "35.07% \u00b1 6.95%",
+    "avg_defaulters_per_cycle": 5.19,
+    "total_shortfall_mean": 11428.08,
+    "cycle_default_probs": [
+      0.6696,
+      0.6488,
+      0.6587,
+      0.6554,
+      0.6517,
+      0.6404,
+      0.6471,
+      0.6229
+    ]
+  },
+  {
+    "group_id": 38,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.75% \u00b1 16.57%",
+    "collection_rate": "57.09% \u00b1 7.18%",
+    "avg_defaulters_per_cycle": 3.43,
+    "total_shortfall_mean": 6522.54,
+    "cycle_default_probs": [
+      0.515,
+      0.475,
+      0.4475,
+      0.435,
+      0.3987,
+      0.3967,
+      0.3954,
+      0.3696
+    ]
+  },
+  {
+    "group_id": 38,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.04% \u00b1 17.09%",
+    "collection_rate": "74.46% \u00b1 5.88%",
+    "avg_defaulters_per_cycle": 2.04,
+    "total_shortfall_mean": 3882.33,
+    "cycle_default_probs": [
+      0.3417,
+      0.2967,
+      0.2829,
+      0.2633,
+      0.2371,
+      0.2154,
+      0.2112,
+      0.195
+    ]
+  },
+  {
+    "group_id": 38,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "78.54% \u00b1 15.09%",
+    "collection_rate": "53.37% \u00b1 7.36%",
+    "avg_defaulters_per_cycle": 3.73,
+    "total_shortfall_mean": 7087.79,
+    "cycle_default_probs": [
+      0.515,
+      0.475,
+      0.4475,
+      0.435,
+      0.3987,
+      0.3967,
+      0.3954,
+      0.6671
+    ]
+  },
+  {
+    "group_id": 38,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.62% \u00b1 11.05%",
+    "collection_rate": "34.52% \u00b1 6.29%",
+    "avg_defaulters_per_cycle": 5.24,
+    "total_shortfall_mean": 9953.62,
+    "cycle_default_probs": [
+      0.9471,
+      0.9317,
+      0.9375,
+      0.5246,
+      0.4988,
+      0.4821,
+      0.4633,
+      0.4537
+    ]
+  },
+  {
+    "group_id": 38,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.83% \u00b1 4.04%",
+    "collection_rate": "30.51% \u00b1 7.87%",
+    "avg_defaulters_per_cycle": 5.56,
+    "total_shortfall_mean": 10562.42,
+    "cycle_default_probs": [
+      0.7392,
+      0.7013,
+      0.7046,
+      0.6842,
+      0.6887,
+      0.6842,
+      0.6763,
+      0.6808
+    ]
+  },
+  {
+    "group_id": 41,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "73.25% \u00b1 16.93%",
+    "collection_rate": "58.19% \u00b1 6.83%",
+    "avg_defaulters_per_cycle": 3.35,
+    "total_shortfall_mean": 6690.0,
+    "cycle_default_probs": [
+      0.4746,
+      0.4633,
+      0.4425,
+      0.4083,
+      0.4142,
+      0.3858,
+      0.3837,
+      0.3725
+    ]
+  },
+  {
+    "group_id": 41,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.54% \u00b1 18.48%",
+    "collection_rate": "74.51% \u00b1 6.09%",
+    "avg_defaulters_per_cycle": 2.04,
+    "total_shortfall_mean": 4079.17,
+    "cycle_default_probs": [
+      0.3113,
+      0.2933,
+      0.2854,
+      0.255,
+      0.2396,
+      0.2288,
+      0.22,
+      0.2062
+    ]
+  },
+  {
+    "group_id": 41,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "77.50% \u00b1 15.61%",
+    "collection_rate": "54.61% \u00b1 7.04%",
+    "avg_defaulters_per_cycle": 3.63,
+    "total_shortfall_mean": 7261.67,
+    "cycle_default_probs": [
+      0.4746,
+      0.4633,
+      0.4425,
+      0.4083,
+      0.4142,
+      0.3858,
+      0.3837,
+      0.6583
+    ]
+  },
+  {
+    "group_id": 41,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.29% \u00b1 10.89%",
+    "collection_rate": "36.65% \u00b1 5.89%",
+    "avg_defaulters_per_cycle": 5.07,
+    "total_shortfall_mean": 10136.67,
+    "cycle_default_probs": [
+      0.8954,
+      0.9054,
+      0.9029,
+      0.4983,
+      0.4796,
+      0.4867,
+      0.4546,
+      0.4454
+    ]
+  },
+  {
+    "group_id": 41,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.38% \u00b1 4.56%",
+    "collection_rate": "33.94% \u00b1 7.51%",
+    "avg_defaulters_per_cycle": 5.28,
+    "total_shortfall_mean": 10570.0,
+    "cycle_default_probs": [
+      0.6925,
+      0.675,
+      0.6654,
+      0.6617,
+      0.6408,
+      0.6579,
+      0.6375,
+      0.6542
+    ]
+  },
+  {
+    "group_id": 42,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.08% \u00b1 16.61%",
+    "collection_rate": "58.33% \u00b1 6.98%",
+    "avg_defaulters_per_cycle": 3.33,
+    "total_shortfall_mean": 6000.0,
+    "cycle_default_probs": [
+      0.47,
+      0.4633,
+      0.4171,
+      0.4146,
+      0.4138,
+      0.4012,
+      0.3771,
+      0.3762
+    ]
+  },
+  {
+    "group_id": 42,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.42% \u00b1 16.68%",
+    "collection_rate": "75.09% \u00b1 5.52%",
+    "avg_defaulters_per_cycle": 1.99,
+    "total_shortfall_mean": 3586.5,
+    "cycle_default_probs": [
+      0.3071,
+      0.3017,
+      0.2567,
+      0.265,
+      0.2346,
+      0.2296,
+      0.2087,
+      0.1892
+    ]
+  },
+  {
+    "group_id": 42,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.62% \u00b1 15.07%",
+    "collection_rate": "54.87% \u00b1 7.12%",
+    "avg_defaulters_per_cycle": 3.61,
+    "total_shortfall_mean": 6498.75,
+    "cycle_default_probs": [
+      0.47,
+      0.4633,
+      0.4171,
+      0.4146,
+      0.4138,
+      0.4012,
+      0.3771,
+      0.6533
+    ]
+  },
+  {
+    "group_id": 42,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.25% \u00b1 11.18%",
+    "collection_rate": "37.03% \u00b1 5.92%",
+    "avg_defaulters_per_cycle": 5.04,
+    "total_shortfall_mean": 9068.25,
+    "cycle_default_probs": [
+      0.9042,
+      0.9096,
+      0.9058,
+      0.4788,
+      0.4792,
+      0.4738,
+      0.4608,
+      0.4258
+    ]
+  },
+  {
+    "group_id": 42,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.71% \u00b1 4.07%",
+    "collection_rate": "32.90% \u00b1 6.84%",
+    "avg_defaulters_per_cycle": 5.37,
+    "total_shortfall_mean": 9663.0,
+    "cycle_default_probs": [
+      0.7,
+      0.68,
+      0.6625,
+      0.6546,
+      0.6562,
+      0.6658,
+      0.6771,
+      0.6721
+    ]
+  },
+  {
+    "group_id": 44,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "74.46% \u00b1 15.69%",
+    "collection_rate": "57.77% \u00b1 6.58%",
+    "avg_defaulters_per_cycle": 3.38,
+    "total_shortfall_mean": 6418.83,
+    "cycle_default_probs": [
+      0.4942,
+      0.4758,
+      0.45,
+      0.4233,
+      0.4183,
+      0.3833,
+      0.3692,
+      0.3642
+    ]
+  },
+  {
+    "group_id": 44,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "33.12% \u00b1 16.62%",
+    "collection_rate": "74.74% \u00b1 5.97%",
+    "avg_defaulters_per_cycle": 2.02,
+    "total_shortfall_mean": 3838.79,
+    "cycle_default_probs": [
+      0.3271,
+      0.3196,
+      0.2646,
+      0.2521,
+      0.2325,
+      0.2179,
+      0.2017,
+      0.205
+    ]
+  },
+  {
+    "group_id": 44,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "79.08% \u00b1 14.40%",
+    "collection_rate": "54.03% \u00b1 6.81%",
+    "avg_defaulters_per_cycle": 3.68,
+    "total_shortfall_mean": 6988.04,
+    "cycle_default_probs": [
+      0.4942,
+      0.4758,
+      0.45,
+      0.4233,
+      0.4183,
+      0.3833,
+      0.3692,
+      0.6637
+    ]
+  },
+  {
+    "group_id": 44,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.58% \u00b1 10.25%",
+    "collection_rate": "36.66% \u00b1 5.55%",
+    "avg_defaulters_per_cycle": 5.07,
+    "total_shortfall_mean": 9628.25,
+    "cycle_default_probs": [
+      0.9104,
+      0.9079,
+      0.9046,
+      0.4983,
+      0.4879,
+      0.48,
+      0.4375,
+      0.4408
+    ]
+  },
+  {
+    "group_id": 44,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.58% \u00b1 4.34%",
+    "collection_rate": "31.42% \u00b1 7.31%",
+    "avg_defaulters_per_cycle": 5.49,
+    "total_shortfall_mean": 10423.88,
+    "cycle_default_probs": [
+      0.7308,
+      0.6958,
+      0.6921,
+      0.6779,
+      0.6729,
+      0.6913,
+      0.6671,
+      0.6583
+    ]
+  },
+  {
+    "group_id": 47,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.17% \u00b1 16.98%",
+    "collection_rate": "58.19% \u00b1 6.65%",
+    "avg_defaulters_per_cycle": 3.34,
+    "total_shortfall_mean": 6021.0,
+    "cycle_default_probs": [
+      0.4892,
+      0.4575,
+      0.4367,
+      0.4288,
+      0.4142,
+      0.3896,
+      0.37,
+      0.3592
+    ]
+  },
+  {
+    "group_id": 47,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.04% \u00b1 17.79%",
+    "collection_rate": "75.23% \u00b1 5.82%",
+    "avg_defaulters_per_cycle": 1.98,
+    "total_shortfall_mean": 3566.25,
+    "cycle_default_probs": [
+      0.3067,
+      0.2858,
+      0.2683,
+      0.2725,
+      0.2379,
+      0.2137,
+      0.2062,
+      0.19
+    ]
+  },
+  {
+    "group_id": 47,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.08% \u00b1 15.84%",
+    "collection_rate": "54.44% \u00b1 6.77%",
+    "avg_defaulters_per_cycle": 3.64,
+    "total_shortfall_mean": 6560.25,
+    "cycle_default_probs": [
+      0.4892,
+      0.4575,
+      0.4367,
+      0.4288,
+      0.4142,
+      0.3896,
+      0.37,
+      0.6587
+    ]
+  },
+  {
+    "group_id": 47,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.25% \u00b1 10.36%",
+    "collection_rate": "36.52% \u00b1 5.84%",
+    "avg_defaulters_per_cycle": 5.08,
+    "total_shortfall_mean": 9141.75,
+    "cycle_default_probs": [
+      0.9067,
+      0.9008,
+      0.9054,
+      0.4883,
+      0.5012,
+      0.4733,
+      0.4567,
+      0.4462
+    ]
+  },
+  {
+    "group_id": 47,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.46% \u00b1 4.47%",
+    "collection_rate": "32.41% \u00b1 7.65%",
+    "avg_defaulters_per_cycle": 5.41,
+    "total_shortfall_mean": 9732.75,
+    "cycle_default_probs": [
+      0.7129,
+      0.6871,
+      0.6771,
+      0.6613,
+      0.6675,
+      0.6713,
+      0.6654,
+      0.6646
+    ]
+  },
+  {
+    "group_id": 48,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "71.67% \u00b1 15.32%",
+    "collection_rate": "58.17% \u00b1 6.51%",
+    "avg_defaulters_per_cycle": 3.35,
+    "total_shortfall_mean": 5689.33,
+    "cycle_default_probs": [
+      0.4642,
+      0.4471,
+      0.4512,
+      0.4238,
+      0.4175,
+      0.3925,
+      0.3846,
+      0.3658
+    ]
+  },
+  {
+    "group_id": 48,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "30.83% \u00b1 15.72%",
+    "collection_rate": "75.69% \u00b1 5.46%",
+    "avg_defaulters_per_cycle": 1.95,
+    "total_shortfall_mean": 3306.5,
+    "cycle_default_probs": [
+      0.2817,
+      0.2875,
+      0.2687,
+      0.2604,
+      0.2346,
+      0.2296,
+      0.2008,
+      0.1817
+    ]
+  },
+  {
+    "group_id": 48,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.71% \u00b1 13.72%",
+    "collection_rate": "54.56% \u00b1 6.66%",
+    "avg_defaulters_per_cycle": 3.63,
+    "total_shortfall_mean": 6179.5,
+    "cycle_default_probs": [
+      0.4642,
+      0.4471,
+      0.4512,
+      0.4238,
+      0.4175,
+      0.3925,
+      0.3846,
+      0.6542
+    ]
+  },
+  {
+    "group_id": 48,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "88.50% \u00b1 10.99%",
+    "collection_rate": "36.93% \u00b1 6.10%",
+    "avg_defaulters_per_cycle": 5.05,
+    "total_shortfall_mean": 8577.92,
+    "cycle_default_probs": [
+      0.9129,
+      0.895,
+      0.9075,
+      0.4875,
+      0.4917,
+      0.4525,
+      0.4483,
+      0.4504
+    ]
+  },
+  {
+    "group_id": 48,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.25% \u00b1 5.31%",
+    "collection_rate": "33.97% \u00b1 7.00%",
+    "avg_defaulters_per_cycle": 5.28,
+    "total_shortfall_mean": 8980.25,
+    "cycle_default_probs": [
+      0.6775,
+      0.6575,
+      0.665,
+      0.6646,
+      0.6542,
+      0.6488,
+      0.655,
+      0.66
+    ]
+  },
+  {
+    "group_id": 49,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "74.29% \u00b1 15.94%",
+    "collection_rate": "57.05% \u00b1 6.95%",
+    "avg_defaulters_per_cycle": 3.44,
+    "total_shortfall_mean": 6871.67,
+    "cycle_default_probs": [
+      0.5146,
+      0.4654,
+      0.4575,
+      0.4254,
+      0.4088,
+      0.4096,
+      0.3746,
+      0.38
+    ]
+  },
+  {
+    "group_id": 49,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "32.29% \u00b1 17.00%",
+    "collection_rate": "74.95% \u00b1 5.54%",
+    "avg_defaulters_per_cycle": 2.0,
+    "total_shortfall_mean": 4008.33,
+    "cycle_default_probs": [
+      0.3217,
+      0.3008,
+      0.2863,
+      0.2579,
+      0.2304,
+      0.2167,
+      0.2029,
+      0.1875
+    ]
+  },
+  {
+    "group_id": 49,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "78.83% \u00b1 15.13%",
+    "collection_rate": "53.32% \u00b1 7.10%",
+    "avg_defaulters_per_cycle": 3.73,
+    "total_shortfall_mean": 7468.33,
+    "cycle_default_probs": [
+      0.5146,
+      0.4654,
+      0.4575,
+      0.4254,
+      0.4088,
+      0.4096,
+      0.3746,
+      0.6783
+    ]
+  },
+  {
+    "group_id": 49,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "89.33% \u00b1 10.40%",
+    "collection_rate": "34.41% \u00b1 5.83%",
+    "avg_defaulters_per_cycle": 5.25,
+    "total_shortfall_mean": 10494.17,
+    "cycle_default_probs": [
+      0.9521,
+      0.9413,
+      0.9408,
+      0.5225,
+      0.5,
+      0.4854,
+      0.4625,
+      0.4425
+    ]
+  },
+  {
+    "group_id": 49,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "99.04% \u00b1 3.48%",
+    "collection_rate": "30.21% \u00b1 7.38%",
+    "avg_defaulters_per_cycle": 5.58,
+    "total_shortfall_mean": 11165.83,
+    "cycle_default_probs": [
+      0.7417,
+      0.7013,
+      0.7004,
+      0.7013,
+      0.6904,
+      0.6796,
+      0.6942,
+      0.6742
+    ]
+  },
+  {
+    "group_id": 50,
+    "scenario": "base_case",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "72.21% \u00b1 16.83%",
+    "collection_rate": "58.29% \u00b1 7.00%",
+    "avg_defaulters_per_cycle": 3.34,
+    "total_shortfall_mean": 6673.33,
+    "cycle_default_probs": [
+      0.4779,
+      0.4492,
+      0.44,
+      0.4292,
+      0.3958,
+      0.4021,
+      0.3629,
+      0.3796
+    ]
+  },
+  {
+    "group_id": 50,
+    "scenario": "optimistic",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "31.87% \u00b1 17.26%",
+    "collection_rate": "75.12% \u00b1 5.89%",
+    "avg_defaulters_per_cycle": 1.99,
+    "total_shortfall_mean": 3980.83,
+    "cycle_default_probs": [
+      0.3158,
+      0.2783,
+      0.2846,
+      0.2471,
+      0.2279,
+      0.2283,
+      0.205,
+      0.2033
+    ]
+  },
+  {
+    "group_id": 50,
+    "scenario": "late_cycle_shock",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "76.54% \u00b1 15.15%",
+    "collection_rate": "54.81% \u00b1 7.12%",
+    "avg_defaulters_per_cycle": 3.61,
+    "total_shortfall_mean": 7230.0,
+    "cycle_default_probs": [
+      0.4779,
+      0.4492,
+      0.44,
+      0.4292,
+      0.3958,
+      0.4021,
+      0.3629,
+      0.6579
+    ]
+  },
+  {
+    "group_id": 50,
+    "scenario": "early_defaults",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "87.25% \u00b1 10.94%",
+    "collection_rate": "38.81% \u00b1 5.81%",
+    "avg_defaulters_per_cycle": 4.9,
+    "total_shortfall_mean": 9790.0,
+    "cycle_default_probs": [
+      0.8729,
+      0.87,
+      0.8733,
+      0.4908,
+      0.4575,
+      0.4496,
+      0.4429,
+      0.4379
+    ]
+  },
+  {
+    "group_id": 50,
+    "scenario": "sustained_stress",
+    "n_iterations": 300,
+    "n_cycles": 8,
+    "failure_rate": "98.79% \u00b1 3.69%",
+    "collection_rate": "34.13% \u00b1 6.83%",
+    "avg_defaulters_per_cycle": 5.27,
+    "total_shortfall_mean": 10540.0,
+    "cycle_default_probs": [
+      0.6892,
+      0.655,
+      0.6687,
+      0.6575,
+      0.6429,
+      0.6625,
+      0.6412,
+      0.6529
+    ]
+  }
+]
